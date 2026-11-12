@@ -1,0 +1,8 @@
+{
+  "source_run": "runs\\transfer\\w64-s101",
+  "gamma": 0.99,
+  "cost_weight": 1.0,
+  "replays": 20,
+  "seconds": 274.76568130002124,
+  "api_calls": 0
+}

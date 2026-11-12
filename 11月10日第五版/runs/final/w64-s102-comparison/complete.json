@@ -1,0 +1,8 @@
+{
+  "source_run": "runs\\final\\w64-s102",
+  "gamma": 0.99,
+  "cost_weight": 1.0,
+  "replays": 20,
+  "seconds": 413.8868866999983,
+  "api_calls": 0
+}

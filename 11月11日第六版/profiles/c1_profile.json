@@ -1,0 +1,58 @@
+{
+  "note": "From C1 (36 hostable ALFRED tasks, 36 pick and 30 place decisions); level 1 = plan_none, level 2 = plan_low_verify_low; 1 abstract unit = 52.2 tokens. Physical reach/placement failures excluded.",
+  "NAV_RISK": {
+    "clear": [
+      0.001,
+      0.0
+    ],
+    "hard": [
+      0.001,
+      0.0
+    ]
+  },
+  "TASK_RISK": {
+    "inspect": [
+      0.154,
+      1.0
+    ],
+    "pick": [
+      0.001,
+      0.0
+    ],
+    "deliver": [
+      0.333,
+      1.0
+    ]
+  },
+  "LOCAL_UNCERTAINTY": {
+    "navigate": [
+      0.2,
+      0.2
+    ],
+    "inspect": [
+      1.0,
+      1.0
+    ],
+    "pick": 1.0,
+    "deliver": 1.0
+  },
+  "EFFECTIVENESS": [
+    0.0,
+    0.522,
+    0.583
+  ],
+  "COST_RANGES": [
+    [
+      0,
+      0
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      11,
+      23
+    ]
+  ]
+}

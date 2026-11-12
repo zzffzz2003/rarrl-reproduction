@@ -1,0 +1,23 @@
+# Office lock and temp files
+~$*
+~WRL*.tmp
+# Python caches
+__pycache__/
+*.pyc
+# Secrets (none should ever be in this folder)
+*.env
+.openai_env
+*.pem
+id_rsa*
+
+# Earlier iterations kept locally only (the repository keeps versions 5 and 6 and the 3D stage)
+/11月9日晚23点第一版/
+/11月10日第二版/
+/11月10日第三版/
+/11月10日第四版/
+/runs/
+/spiral_experiment/
+/robot_reasoning/
+/refine-logs/
+/.planning/
+/MANIFEST.md

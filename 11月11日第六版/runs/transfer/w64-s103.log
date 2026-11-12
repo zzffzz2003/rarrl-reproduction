@@ -1,0 +1,16 @@
+task_decomposition: 1,048,576 CPU steps, 58.9s including evaluation
+  never      success 43.6%; THINK 0.00; cost 0.0
+  always     success 55.5%; THINK 4.69; cost 66.7
+  fixed      success 53.2%; THINK 2.58; cost 39.0
+  threshold  success 60.9%; THINK 4.57; cost 65.1
+  always_unbudgeted success 83.0%; THINK 10.61; cost 164.6
+  ppo        success 57.8%; THINK 7.52; cost 56.5
+  ppo_sampled success 58.0%; THINK 7.32; cost 56.4
+structured_navigation: 1,048,576 CPU steps, 57.6s including evaluation
+  never      success 53.2%; THINK 0.00; cost 0.0
+  always     success 71.3%; THINK 4.69; cost 66.6
+  fixed      success 64.2%; THINK 2.03; cost 31.4
+  threshold  success 78.0%; THINK 4.38; cost 63.2
+  always_unbudgeted success 89.0%; THINK 8.11; cost 125.7
+  ppo        success 72.5%; THINK 5.97; cost 62.9
+  ppo_sampled success 72.5%; THINK 5.94; cost 61.3

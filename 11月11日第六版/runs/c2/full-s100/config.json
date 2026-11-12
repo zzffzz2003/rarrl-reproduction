@@ -1,0 +1,133 @@
+{
+  "tasks": [
+    "task_decomposition"
+  ],
+  "seed": 100,
+  "steps_per_task": 1048576,
+  "num_envs": 8,
+  "ppo": {
+    "width": 64,
+    "horizon": 64,
+    "lr": 0.0003,
+    "gamma": 0.99,
+    "gae": 0.95,
+    "clip": 0.2,
+    "epochs": 4,
+    "minibatch": 128,
+    "value_coef": 0.5,
+    "entropy_coef": 0.003
+  },
+  "cost_weight": 1.0,
+  "cost_scale": 400,
+  "horizon": 50,
+  "test_replays": 20,
+  "observation": "full",
+  "profile": {
+    "note": "C2 profile, option B (level 1 = planner effort none, level 2 = planner effort low). Episode shaped like a 3D C2 episode: one navigation hop, one inspection (choose the object), pick (decide the processing: none/heat/cool/clean), one carrying hop, deliver (choose the receptacle). Grounding from C1 (type level), processing from c2_results/process_example.jsonl (task convention + one example in the prompt). Wrong grounding or processing is fatal; physical failures excluded (executor v2: 35/35). 1 unit = 36.1 tokens.",
+    "LEG_RANGES": {
+      "task_decomposition": [
+        1,
+        1
+      ],
+      "structured_navigation": [
+        1,
+        1
+      ]
+    },
+    "SLOT_RANGE": [
+      1,
+      2
+    ],
+    "NAV_RISK": {
+      "clear": [
+        0.01,
+        0.0
+      ],
+      "hard": [
+        0.01,
+        0.0
+      ]
+    },
+    "TASK_RISK": {
+      "inspect": [
+        0.306,
+        1.0
+      ],
+      "pick": [
+        0.16,
+        1.0
+      ],
+      "deliver": [
+        0.333,
+        1.0
+      ]
+    },
+    "LOCAL_UNCERTAINTY": {
+      "navigate": [
+        0.2,
+        0.2
+      ],
+      "inspect": [
+        1.0,
+        1.0
+      ],
+      "pick": 1.0,
+      "deliver": 1.0
+    },
+    "EFFECTIVENESS": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "PHASE_EFFECTIVENESS": {
+      "inspect": [
+        0.0,
+        0.321,
+        0.321
+      ],
+      "deliver": [
+        0.0,
+        0.706,
+        0.824
+      ],
+      "pick": [
+        0.0,
+        -0.809,
+        0.294
+      ],
+      "navigate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "carry": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "COST_RANGES": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        5,
+        15
+      ]
+    ]
+  },
+  "evaluation": "greedy (ppo) and sampled (ppo_sampled)",
+  "scenario_counts": {
+    "train": 1000,
+    "validation": 200,
+    "test": 200
+  },
+  "device": "cpu",
+  "reasoning": "symbolic",
+  "api_calls": 0
+}

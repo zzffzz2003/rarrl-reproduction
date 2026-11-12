@@ -1,0 +1,8 @@
+task_decomposition: 1,048,576 CPU steps, 85.4s including evaluation
+  never      success 48.8%; THINK 0.00; cost 0.0
+  always     success 52.1%; THINK 4.46; cost 67.5
+  fixed      success 55.2%; THINK 1.64; cost 27.7
+  threshold  success 67.6%; THINK 3.35; cost 53.9
+  always_unbudgeted success 70.9%; THINK 10.32; cost 175.7
+  ppo        success 69.5%; THINK 2.74; cost 29.5
+  ppo_sampled success 69.2%; THINK 2.95; cost 29.5
