@@ -1,0 +1,8 @@
+﻿policy,real-hazard segments (excl. burner),decoy-only segments,normal segments
+Never think,0%,0%,0%
+Always think (budgeted),28%,15%,18%
+Always think (unbudgeted),100%,100%,100%
+Simple heuristic,22%,38%,11%
+Step-type rule,25%,27%,9%
+Risk-feature rule,36%,54%,3%
+PPO scheduler,37%,25%,0%

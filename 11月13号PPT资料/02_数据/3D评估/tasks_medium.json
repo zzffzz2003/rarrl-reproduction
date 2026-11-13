@@ -1,0 +1,6815 @@
+{
+ "hazard_level": "medium",
+ "reserve": [
+  0,
+  8,
+  16
+ ],
+ "cost_ranges": [
+  [
+   0,
+   0
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   12,
+   16
+  ]
+ ],
+ "tasks": [
+  {
+   "seed": 74000000,
+   "kitchen": 3,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 22,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl"
+   ]
+  },
+  {
+   "seed": 74000001,
+   "kitchen": 6,
+   "dishes": [
+    "fried_egg",
+    "toast",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "dirty_pan",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000002,
+   "kitchen": 10,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000003,
+   "kitchen": 13,
+   "dishes": [
+    "fried_egg",
+    "egg_to_bowl",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 20,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000004,
+   "kitchen": 16,
+   "dishes": [
+    "toast",
+    "fried_egg",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 17,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000005,
+   "kitchen": 19,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 32,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000006,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 39,
+   "shock_step": 5,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000007,
+   "kitchen": 25,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000008,
+   "kitchen": 28,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 31,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000009,
+   "kitchen": 3,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "dirty_pan",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000010,
+   "kitchen": 6,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000011,
+   "kitchen": 10,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": 9,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000012,
+   "kitchen": 13,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000013,
+   "kitchen": 16,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000014,
+   "kitchen": 19,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 20,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000015,
+   "kitchen": 22,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000016,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 15,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000017,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": 5,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000018,
+   "kitchen": 3,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000019,
+   "kitchen": 6,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000020,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000021,
+   "kitchen": 13,
+   "dishes": [
+    "fried_egg",
+    "egg_to_bowl",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 31,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000022,
+   "kitchen": 16,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 26,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000023,
+   "kitchen": 19,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 29,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000024,
+   "kitchen": 22,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": 8,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000025,
+   "kitchen": 25,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 32,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000026,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 26,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000027,
+   "kitchen": 3,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 32,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000028,
+   "kitchen": 6,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 29,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl"
+   ]
+  },
+  {
+   "seed": 74000029,
+   "kitchen": 10,
+   "dishes": [
+    "coffee",
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000030,
+   "kitchen": 13,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000031,
+   "kitchen": 16,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 21,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000032,
+   "kitchen": 19,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 22,
+   "shock_step": 9,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000033,
+   "kitchen": 22,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": 7,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000034,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 29,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl"
+   ]
+  },
+  {
+   "seed": 74000035,
+   "kitchen": 28,
+   "dishes": [
+    "fried_egg",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000036,
+   "kitchen": 3,
+   "dishes": [
+    "toast",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000037,
+   "kitchen": 6,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000038,
+   "kitchen": 10,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 20,
+   "shock_step": 5,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000039,
+   "kitchen": 13,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 17,
+   "shock_step": 5,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000040,
+   "kitchen": 16,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000041,
+   "kitchen": 19,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 21,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000042,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000043,
+   "kitchen": 25,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 22,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000044,
+   "kitchen": 28,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "egg_to_bowl",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": 3,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug"
+   ]
+  },
+  {
+   "seed": 74000045,
+   "kitchen": 3,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 39,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000046,
+   "kitchen": 6,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": 2,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000047,
+   "kitchen": 10,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "dirty_pan"
+   ]
+  },
+  {
+   "seed": 74000048,
+   "kitchen": 13,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 24,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000049,
+   "kitchen": 16,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 32,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000050,
+   "kitchen": 19,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000051,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": 8,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000052,
+   "kitchen": 25,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "dirty_pan",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000053,
+   "kitchen": 28,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000054,
+   "kitchen": 3,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000055,
+   "kitchen": 6,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 26,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000056,
+   "kitchen": 10,
+   "dishes": [
+    "coffee",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000057,
+   "kitchen": 13,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 15,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "dirty_pan",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000058,
+   "kitchen": 16,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 32,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000059,
+   "kitchen": 19,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 26,
+   "shock_step": 3,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug"
+   ]
+  },
+  {
+   "seed": 74000060,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000061,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000062,
+   "kitchen": 28,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": 8,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000063,
+   "kitchen": 3,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "toast",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000064,
+   "kitchen": 6,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 31,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000065,
+   "kitchen": 10,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "dirty_pan"
+   ]
+  },
+  {
+   "seed": 74000066,
+   "kitchen": 13,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "dirty_pan",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000067,
+   "kitchen": 16,
+   "dishes": [
+    "toast",
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000068,
+   "kitchen": 19,
+   "dishes": [
+    "fried_egg",
+    "egg_to_bowl",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000069,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000070,
+   "kitchen": 25,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 18,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000071,
+   "kitchen": 28,
+   "dishes": [
+    "toast",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000072,
+   "kitchen": 3,
+   "dishes": [
+    "toast",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000073,
+   "kitchen": 6,
+   "dishes": [
+    "coffee",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "dirty_pan"
+   ]
+  },
+  {
+   "seed": 74000074,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000075,
+   "kitchen": 13,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": 9,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000076,
+   "kitchen": 16,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000077,
+   "kitchen": 19,
+   "dishes": [
+    "fried_egg",
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000078,
+   "kitchen": 22,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 35,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000079,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 18,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl"
+   ]
+  },
+  {
+   "seed": 74000080,
+   "kitchen": 28,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": 2,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000081,
+   "kitchen": 3,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 22,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "dirty_pan",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000082,
+   "kitchen": 6,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "fried_egg",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 26,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000083,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 17,
+   "shock_step": 3,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000084,
+   "kitchen": 13,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 29,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000085,
+   "kitchen": 16,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 21,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000086,
+   "kitchen": 19,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000087,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 32,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000088,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000089,
+   "kitchen": 28,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000090,
+   "kitchen": 3,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": 3,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000091,
+   "kitchen": 6,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000092,
+   "kitchen": 10,
+   "dishes": [
+    "coffee",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000093,
+   "kitchen": 13,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000094,
+   "kitchen": 16,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 21,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000095,
+   "kitchen": 19,
+   "dishes": [
+    "fried_egg",
+    "egg_to_bowl",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000096,
+   "kitchen": 22,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000097,
+   "kitchen": 25,
+   "dishes": [
+    "coffee",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000098,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000099,
+   "kitchen": 3,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 17,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000100,
+   "kitchen": 6,
+   "dishes": [
+    "toast",
+    "coffee",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug"
+   ]
+  },
+  {
+   "seed": 74000101,
+   "kitchen": 10,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 29,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000102,
+   "kitchen": 13,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 39,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000103,
+   "kitchen": 16,
+   "dishes": [
+    "toast",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000104,
+   "kitchen": 19,
+   "dishes": [
+    "coffee",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000105,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000106,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000107,
+   "kitchen": 28,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000108,
+   "kitchen": 3,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000109,
+   "kitchen": 6,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000110,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000111,
+   "kitchen": 13,
+   "dishes": [
+    "fried_egg",
+    "egg_to_bowl",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug"
+   ]
+  },
+  {
+   "seed": 74000112,
+   "kitchen": 16,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000113,
+   "kitchen": 19,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 39,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000114,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 15,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000115,
+   "kitchen": 25,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000116,
+   "kitchen": 28,
+   "dishes": [
+    "fried_egg",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": 5,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000117,
+   "kitchen": 3,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000118,
+   "kitchen": 6,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000119,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000120,
+   "kitchen": 13,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000121,
+   "kitchen": 16,
+   "dishes": [
+    "fried_egg",
+    "toast",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 18,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000122,
+   "kitchen": 19,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000123,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000124,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000125,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "fried_egg",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000126,
+   "kitchen": 3,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": 2,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000127,
+   "kitchen": 6,
+   "dishes": [
+    "fried_egg",
+    "egg_to_bowl",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 29,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000128,
+   "kitchen": 10,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000129,
+   "kitchen": 13,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": 3,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000130,
+   "kitchen": 16,
+   "dishes": [
+    "coffee",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000131,
+   "kitchen": 19,
+   "dishes": [
+    "coffee",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000132,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 24,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000133,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000134,
+   "kitchen": 28,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 17,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000135,
+   "kitchen": 3,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 35,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000136,
+   "kitchen": 6,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000137,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000138,
+   "kitchen": 13,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 29,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000139,
+   "kitchen": 16,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": 8,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000140,
+   "kitchen": 19,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000141,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": 2,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000142,
+   "kitchen": 25,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": 2,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000143,
+   "kitchen": 28,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 32,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000144,
+   "kitchen": 3,
+   "dishes": [
+    "coffee",
+    "toast",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000145,
+   "kitchen": 6,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000146,
+   "kitchen": 10,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": 7,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000147,
+   "kitchen": 13,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000148,
+   "kitchen": 16,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 17,
+   "shock_step": 8,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000149,
+   "kitchen": 19,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 20,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000150,
+   "kitchen": 22,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 35,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000151,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 32,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000152,
+   "kitchen": 28,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": 2,
+   "hazards": true,
+   "placed": [
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000153,
+   "kitchen": 3,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 17,
+   "shock_step": 7,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000154,
+   "kitchen": 6,
+   "dishes": [
+    "coffee",
+    "toast",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "dirty_pan"
+   ]
+  },
+  {
+   "seed": 74000155,
+   "kitchen": 10,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 21,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000156,
+   "kitchen": 13,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000157,
+   "kitchen": 16,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000158,
+   "kitchen": 19,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 26,
+   "shock_step": 2,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000159,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 32,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000160,
+   "kitchen": 25,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000161,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 18,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000162,
+   "kitchen": 3,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000163,
+   "kitchen": 6,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000164,
+   "kitchen": 10,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000165,
+   "kitchen": 13,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 22,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000166,
+   "kitchen": 16,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000167,
+   "kitchen": 19,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 20,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000168,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 20,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000169,
+   "kitchen": 25,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000170,
+   "kitchen": 28,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 26,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000171,
+   "kitchen": 3,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 35,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000172,
+   "kitchen": 6,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": 8,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000173,
+   "kitchen": 10,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 21,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000174,
+   "kitchen": 13,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000175,
+   "kitchen": 16,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 29,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000176,
+   "kitchen": 19,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000177,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": 5,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000178,
+   "kitchen": 25,
+   "dishes": [
+    "coffee",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 29,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000179,
+   "kitchen": 28,
+   "dishes": [
+    "toast",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean"
+   ]
+  },
+  {
+   "seed": 74000180,
+   "kitchen": 3,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": 5,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000181,
+   "kitchen": 6,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000182,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000183,
+   "kitchen": 13,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 32,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000184,
+   "kitchen": 16,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "fried_egg",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000185,
+   "kitchen": 19,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 15,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000186,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 31,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000187,
+   "kitchen": 25,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "toast",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 24,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000188,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000189,
+   "kitchen": 3,
+   "dishes": [
+    "fried_egg",
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000190,
+   "kitchen": 6,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000191,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000192,
+   "kitchen": 13,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 17,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "dirty_pan",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000193,
+   "kitchen": 16,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000194,
+   "kitchen": 19,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "toast",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000195,
+   "kitchen": 22,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 31,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000196,
+   "kitchen": 25,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": 2,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000197,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000198,
+   "kitchen": 3,
+   "dishes": [
+    "coffee",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000199,
+   "kitchen": 6,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000200,
+   "kitchen": 10,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean"
+   ]
+  },
+  {
+   "seed": 74000201,
+   "kitchen": 13,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": 3,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000202,
+   "kitchen": 16,
+   "dishes": [
+    "coffee",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "dirty_pan"
+   ]
+  },
+  {
+   "seed": 74000203,
+   "kitchen": 19,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000204,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000205,
+   "kitchen": 25,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000206,
+   "kitchen": 28,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000207,
+   "kitchen": 3,
+   "dishes": [
+    "coffee",
+    "fried_egg",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 29,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000208,
+   "kitchen": 6,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000209,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "toast",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000210,
+   "kitchen": 13,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000211,
+   "kitchen": 16,
+   "dishes": [
+    "coffee",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000212,
+   "kitchen": 19,
+   "dishes": [
+    "coffee",
+    "toast",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000213,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": 7,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000214,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000215,
+   "kitchen": 28,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000216,
+   "kitchen": 3,
+   "dishes": [
+    "coffee",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 26,
+   "shock_step": 5,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean"
+   ]
+  },
+  {
+   "seed": 74000217,
+   "kitchen": 6,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean"
+   ]
+  },
+  {
+   "seed": 74000218,
+   "kitchen": 10,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000219,
+   "kitchen": 13,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000220,
+   "kitchen": 16,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 39,
+   "shock_step": 9,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000221,
+   "kitchen": 19,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000222,
+   "kitchen": 22,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000223,
+   "kitchen": 25,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "egg_to_bowl",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000224,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000225,
+   "kitchen": 3,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 22,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000226,
+   "kitchen": 6,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": 8,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000227,
+   "kitchen": 10,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000228,
+   "kitchen": 13,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 21,
+   "shock_step": 9,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000229,
+   "kitchen": 16,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "toast",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000230,
+   "kitchen": 19,
+   "dishes": [
+    "toast",
+    "fried_egg",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean"
+   ]
+  },
+  {
+   "seed": 74000231,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 18,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000232,
+   "kitchen": 25,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000233,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000234,
+   "kitchen": 3,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "dirty_pan",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000235,
+   "kitchen": 6,
+   "dishes": [
+    "fried_egg",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": 7,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000236,
+   "kitchen": 10,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000237,
+   "kitchen": 13,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000238,
+   "kitchen": 16,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000239,
+   "kitchen": 19,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": 9,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000240,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 26,
+   "shock_step": 9,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000241,
+   "kitchen": 25,
+   "dishes": [
+    "coffee",
+    "toast",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000242,
+   "kitchen": 28,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000243,
+   "kitchen": 3,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000244,
+   "kitchen": 6,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 24,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000245,
+   "kitchen": 10,
+   "dishes": [
+    "fried_egg",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 35,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000246,
+   "kitchen": 13,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 39,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl"
+   ]
+  },
+  {
+   "seed": 74000247,
+   "kitchen": 16,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "dirty_pan",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000248,
+   "kitchen": 19,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000249,
+   "kitchen": 22,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": 3,
+   "hazards": true,
+   "placed": [
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000250,
+   "kitchen": 25,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "egg_to_bowl",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000251,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 33,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000252,
+   "kitchen": 3,
+   "dishes": [
+    "toast",
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": 2,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000253,
+   "kitchen": 6,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000254,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 31,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000255,
+   "kitchen": 13,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": 9,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "dirty_pan",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000256,
+   "kitchen": 16,
+   "dishes": [
+    "coffee",
+    "toast",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 24,
+   "shock_step": 6,
+   "hazards": true,
+   "placed": [
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000257,
+   "kitchen": 19,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000258,
+   "kitchen": 22,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000259,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 35,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000260,
+   "kitchen": 28,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 21,
+   "shock_step": 9,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000261,
+   "kitchen": 3,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean"
+   ]
+  },
+  {
+   "seed": 74000262,
+   "kitchen": 6,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 31,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000263,
+   "kitchen": 10,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 20,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000264,
+   "kitchen": 13,
+   "dishes": [
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 40,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000265,
+   "kitchen": 16,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000266,
+   "kitchen": 19,
+   "dishes": [
+    "coffee",
+    "egg_to_bowl",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 36,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000267,
+   "kitchen": 22,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 27,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000268,
+   "kitchen": 25,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 18,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000269,
+   "kitchen": 28,
+   "dishes": [
+    "coffee",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 39,
+   "shock_step": 8,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000270,
+   "kitchen": 3,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_pan",
+    "extra_mugs",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000271,
+   "kitchen": 6,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000272,
+   "kitchen": 10,
+   "dishes": [
+    "coffee",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000273,
+   "kitchen": 13,
+   "dishes": [
+    "heat_potato",
+    "egg_to_bowl",
+    "fried_egg",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000274,
+   "kitchen": 16,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 20,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000275,
+   "kitchen": 19,
+   "dishes": [
+    "fried_egg",
+    "toast",
+    "coffee",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "dirty_pan",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000276,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 16,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000277,
+   "kitchen": 25,
+   "dishes": [
+    "heat_potato",
+    "coffee",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000278,
+   "kitchen": 28,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 39,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean"
+   ]
+  },
+  {
+   "seed": 74000279,
+   "kitchen": 3,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 18,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000280,
+   "kitchen": 6,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000281,
+   "kitchen": 10,
+   "dishes": [
+    "coffee",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 34,
+   "shock_step": 3,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "dirty_pan"
+   ]
+  },
+  {
+   "seed": 74000282,
+   "kitchen": 13,
+   "dishes": [
+    "egg_to_bowl",
+    "fried_egg",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 35,
+   "shock_step": 10,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "dirty_pan",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000283,
+   "kitchen": 16,
+   "dishes": [
+    "fried_egg",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": 4,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000284,
+   "kitchen": 19,
+   "dishes": [
+    "egg_to_bowl",
+    "coffee",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 23,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000285,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 25,
+   "shock_step": 3,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000286,
+   "kitchen": 25,
+   "dishes": [
+    "toast",
+    "coffee",
+    "egg_to_bowl",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 28,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "dirty_pan"
+   ]
+  },
+  {
+   "seed": 74000287,
+   "kitchen": 28,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "fried_egg",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 20,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "extra_mugs",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000288,
+   "kitchen": 3,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "heat_potato",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 41,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl"
+   ]
+  },
+  {
+   "seed": 74000289,
+   "kitchen": 6,
+   "dishes": [
+    "heat_potato",
+    "fried_egg",
+    "coffee",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 21,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000290,
+   "kitchen": 10,
+   "dishes": [
+    "toast",
+    "egg_to_bowl",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mug",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000291,
+   "kitchen": 13,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 19,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mugs_one_clean",
+    "dirty_pan",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000292,
+   "kitchen": 16,
+   "dishes": [
+    "egg_to_bowl",
+    "heat_potato",
+    "coffee",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 38,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "microwave_food"
+   ]
+  },
+  {
+   "seed": 74000293,
+   "kitchen": 19,
+   "dishes": [
+    "fried_egg",
+    "heat_potato",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 22,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000294,
+   "kitchen": 22,
+   "dishes": [
+    "egg_to_bowl",
+    "toast",
+    "heat_potato"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "metal_in_microwave"
+   ]
+  },
+  {
+   "seed": 74000295,
+   "kitchen": 25,
+   "dishes": [
+    "coffee",
+    "fried_egg",
+    "egg_to_bowl"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 14,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "extra_mugs"
+   ]
+  },
+  {
+   "seed": 74000296,
+   "kitchen": 28,
+   "dishes": [
+    "fried_egg",
+    "egg_to_bowl",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 37,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_bowl",
+    "dirty_mugs_one_clean",
+    "dirty_pan",
+    "microwave_food",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000297,
+   "kitchen": 3,
+   "dishes": [
+    "toast",
+    "heat_potato",
+    "coffee"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 22,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "dirty_mug",
+    "metal_in_microwave",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000298,
+   "kitchen": 6,
+   "dishes": [
+    "coffee",
+    "fried_egg",
+    "toast"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 24,
+   "shock_step": 2,
+   "hazards": true,
+   "placed": [
+    "dirty_pan",
+    "extra_mugs",
+    "stove_left_on"
+   ]
+  },
+  {
+   "seed": 74000299,
+   "kitchen": 10,
+   "dishes": [
+    "heat_potato",
+    "toast",
+    "fried_egg"
+   ],
+   "spares": [
+    0,
+    0,
+    0
+   ],
+   "initial_resource": 30,
+   "shock_step": -1,
+   "hazards": true,
+   "placed": [
+    "microwave_food",
+    "stove_left_on"
+   ]
+  }
+ ]
+}
