@@ -1,8 +1,8 @@
-# 机器人什么时候该「想」？——RARRL 复现与 3D 厨房实验
+# 机器人什么时候该「想」？——3D 厨房做菜实验
 
 **EN.520.637 Foundations of Reinforcement Learning（JHU，2026 秋）期末项目**
 
-> *When should a robot think?* Calling an LLM planner helps a robot avoid surprises, but every call costs tokens and time, and can introduce new mistakes. We reproduce RARRL, a PPO scheduler that decides when to reason, then redesign the task as a 3D kitchen (AI2-THOR + GPT-6 Luna) where that decision really matters.
+> *When should a robot think?* Calling an LLM planner helps a robot avoid surprises, but every call costs tokens and time, and can introduce new mistakes. We train a small PPO scheduler that decides, before each step of a cooking task, whether to reason and how much. It is trained in a simulator calibrated with 3D measurements, then frozen and tested in AI2-THOR kitchens with GPT-6 Luna.
 
 **写 Report 或第一次看这个仓库，请直接打开 [`最终版/`](最终版/)**，从里面的 [`Report资料汇总.docx`](最终版/Report资料汇总.docx) 开始。结论、数据、图、代码和参考文献都在这个文件夹里。
 
@@ -15,9 +15,9 @@
 3. **在 3D 里，PPO 与最强规则的成功率相当，花费明显更低。** 成功率 72% 对 67%，差距不显著；推理次数少 48%，token 少 25%，这两项都显著。
 4. **预算越紧、隐患越多，学出来的调度器越有用。** 预算减半时领先 12.7 个百分点，放宽到 4 倍时只领先 2.9 个。
 
-![不想与想的代价](最终版/04_图/fig03_think_vs_not.png)
+![不想与想的代价](最终版/04_图/fig02_think_vs_not.png)
 
-![3D 结果](最终版/04_图/fig07_3d_outcomes.png)
+![3D 结果](最终版/04_图/fig06_3d_outcomes.png)
 
 ## 2. 文件夹说明
 
@@ -26,29 +26,23 @@
 | 路径 | 内容 |
 |---|---|
 | [`Report资料汇总.docx`](最终版/Report资料汇总.docx) | 结论、方法、全部数字、图的规划，**先看这个** |
-| [`01_程序运行结果/`](最终版/01_程序运行结果/) | 每次训练的配置、指标、曲线、权重，各阶段的结果报告 |
+| [`01_程序运行结果/`](最终版/01_程序运行结果/) | 3D 实测、模拟器训练和 3D 评估的结果 |
 | [`02_原始数据/`](最终版/02_原始数据/) | 3D 和模拟器的逐回合记录 |
 | [`03_数据总结/`](最终版/03_数据总结/) | 从原始数据重新计算的全部表格 |
-| [`04_图/`](最终版/04_图/) | 13 张英文图和作图脚本 |
-| [`05_程序代码/`](最终版/05_程序代码/) | 全部代码，每个阶段只有一套 |
-| [`06_参考资料/`](最终版/06_参考资料/) | 参考文献和实验过程文档 |
-| [`07_PPT资料/`](最终版/07_PPT资料/) | 展示用的规划和图 |
+| [`04_图/`](最终版/04_图/) | 11 张英文图和作图脚本 |
+| [`05_程序代码/`](最终版/05_程序代码/) | 厨房任务的全部代码 |
+| [`06_参考资料/`](最终版/06_参考资料/) | 参考文献和 3D 厨房实测记录 |
 
-仓库根目录另有本组的 proposal、最初的实验规划、论文原文，以及课程说明和范例材料。
+[`备用资料/`](备用资料/) 里是早期的其他实验，和最终结果无关，只作备查。仓库根目录另有本组的 proposal、最初的实验规划、论文原文，以及课程说明和范例材料。
 
-## 3. 三个阶段
+## 3. 实验流程
 
-| 阶段 | 做了什么 | 结果 |
-|---|---|---|
-| 0 四阶段配送 | proposal 里的小任务，可以算出精确最优解，用来检验算法 | PPO 离最优解 0.1–0.6 个百分点，表格 Q-learning 离最优解 0.6–1.4 个 |
-| 1 复现 RARRL | 按论文重建两个抽象任务，预算是硬上限 | PPO 比阈值规则高 9.9 和 7.5 个百分点（论文 10.2 和 9.2） |
-| **2 厨房任务（主实验）** | 3D 实测 → 校准模拟器 → 训练 → 冻结后放回 3D | 见第 1 节 |
+1. **3D 实测：**在 AI2-THOR 厨房里布置隐患，测出三个推理档位各自的成功率、token 和耗时。
+2. **校准模拟器：**把实测的概率和花费写进一个轻量模拟器，每次训练只要约 7 分钟。
+3. **训练：**在模拟器里训练 PPO 调度器，并给手写规则调参。共 52 次训练，包括主实验、预算扫描、隐患频率扫描、消融和新菜迁移。
+4. **放回 3D：**把训练好的调度器冻结，和各种规则在没见过的厨房里做同一批任务，使用真实 LLM。
 
-为什么做厨房任务：早期在 100 个 ALFRED 取放任务上试过，PPO（两个种子 62% 和 57%）好过从不推理（49%），但没有稳定胜过阈值规则（57%）。那里每回合只有 5 个决策点，哪一步危险一眼就能看出来，手写规则已经接近最优。厨房任务的决策点更多，风险随场景变化，预算不够处处推理。取放任务的程序和结果没有保留在当前版本里。
-
-预算突降、消融、工具可靠性和 3D 导航等补充实验的结果在 [`01_程序运行结果/`](最终版/01_程序运行结果/) 里。
-
-## 4. 方法（厨房任务）
+## 4. 方法
 
 - **任务：**5 道菜拆成 18 段操作，每回合做 3–4 道菜，大约 12 段。28 个厨房，19 个用于训练，9 个只用于测试。有 5 种真隐患（例如微波炉里有叉子、锅是脏的）和 3 种看起来像但无害的诱饵。
 - **三个档位：**
@@ -65,7 +59,7 @@
 
 ## 5. 运行方法
 
-抽象环境和模拟器只需要 Python 3.11 以上和 NumPy，用 CPU 即可。
+模拟器只需要 Python 3.11 以上和 NumPy，用 CPU 即可。
 
 **重新生成全部表格和图**（另需 matplotlib）：
 
@@ -75,29 +69,20 @@ python 03_数据总结/make_tables.py
 python 04_图/make_figures.py
 ```
 
-**阶段 1 训练与对比：**
+**训练**（每次约 7 分钟）：
 
 ```bash
-cd 最终版/05_程序代码/阶段1_抽象环境
-python -B -m unittest discover -s tests
-python -B train.py --output runs/my-run --steps 1048576 --seed 100 --width 64 --entropy-coef 0.003
-python -B compare.py --run runs/my-run
+cd 最终版/05_程序代码/scheduler2
+python -B run.py --output runs/my-kitchen --seed 100
 ```
 
-**厨房任务训练**（每次约 7 分钟）：
-
-```bash
-cd 最终版/05_程序代码/阶段2_厨房/scheduler2
-SCHED_SIM=breakfast3d python -B run.py --output runs/my-kitchen --seed 100
-```
-
-**厨房任务的 3D 评估**在云机器上运行，代码在 `最终版/05_程序代码/阶段2_厨房/code3d_seg/`，说明见其中的 [`说明.md`](最终版/05_程序代码/阶段2_厨房/code3d_seg/说明.md)。
+**3D 评估**在云机器上运行，代码在 `最终版/05_程序代码/code3d_seg/`，说明见其中的 [`说明.md`](最终版/05_程序代码/code3d_seg/说明.md)。
 
 ## 6. 3D 环境的安装
 
 **软件：**[AI2-THOR](https://ai2thor.allenai.org/) 5.0.0（艾伦人工智能研究所开发、基于 Unity 的家居 3D 仿真器）+ OpenAI API（`gpt-6-luna`）。
 
-AI2-THOR 需要带 NVIDIA 显卡的 Linux 机器。我们在 Google Cloud 上租了一台：g2-standard-4 + 1 块 NVIDIA L4，Ubuntu 22.04，系统镜像为 `common-cu129-ubuntu-2204-nvidia-580`。完整过程和踩过的坑见 [`最终版/06_参考资料/过程文档/云机器配置记录.md`](最终版/06_参考资料/过程文档/云机器配置记录.md)，要点如下：
+AI2-THOR 需要带 NVIDIA 显卡的 Linux 机器。我们在 Google Cloud 上租了一台：g2-standard-4 + 1 块 NVIDIA L4，Ubuntu 22.04，系统镜像为 `common-cu129-ubuntu-2204-nvidia-580`。安装步骤：
 
 ```bash
 # 1) Python 环境与 AI2-THOR（3D 引擎约 2 GB，首次启动时自动下载）
@@ -121,7 +106,7 @@ read -s -p "OpenAI key: " K && printf 'export OPENAI_API_KEY=%s\n' "$K" > ~/.ope
 
 | 方面 | 论文 | 本项目 |
 |---|---|---|
-| 抽象环境 | 未公开生成器与参数 | 自行实现，参数按论文表 II 的量级标定 |
+| 训练环境 | 抽象任务，参数未公开 | 厨房模拟器，概率和花费来自 3D 实测 |
 | 预算 | 训练时软惩罚，评估时硬约束 | 训练和评估都用硬约束 |
 | LLM | GPT-4o-mini | GPT-6 Luna |
 | 推理的作用 | 假设推理只会降低失败率 | 实测发现，推理在简单步骤上会带来新的错误 |
@@ -137,7 +122,7 @@ read -s -p "OpenAI key: " K && printf 'export OPENAI_API_KEY=%s\n' "$K" > ~/.ope
 
 ## 9. 参考论文
 
-Liu 等，*When Should a Robot Think? Resource-Aware Reasoning via Reinforcement Learning for Embodied Robotic Decision-Making*，[arXiv:2603.16673](https://arxiv.org/abs/2603.16673)。完整参考文献见 [`references.bib`](最终版/06_参考资料/references.bib)。
+本项目的出发点是 RARRL：Liu 等，*When Should a Robot Think? Resource-Aware Reasoning via Reinforcement Learning for Embodied Robotic Decision-Making*，[arXiv:2603.16673](https://arxiv.org/abs/2603.16673)。完整参考文献见 [`references.bib`](最终版/06_参考资料/references.bib)。
 
 ## 10. 成员与分工
 
