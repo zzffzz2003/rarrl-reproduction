@@ -1,7 +1,7 @@
 """Draw the report figures from ../03_数据总结/tables/all_tables.json (run make_tables.py first).
 
 fig09 (episode timeline) and fig12 (PPO reasoning map) come from
-05_程序代码/阶段3_厨房/scheduler2/plot_eval3d.py and are kept as they are.
+05_程序代码/阶段2_厨房/scheduler2/plot_eval3d.py and are kept as they are.
 """
 import csv, json
 from pathlib import Path
@@ -13,7 +13,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 T = json.load(open(HERE.parent / "03_数据总结/tables/all_tables.json", encoding="utf-8"))
-A3 = HERE.parent / "01_程序运行结果/阶段3_厨房任务/抽象环境_52次训练"
+A3 = HERE.parent / "01_程序运行结果/阶段2_厨房任务/抽象环境_52次训练"
 INK, INK2, GRID = "#0b0b0b", "#52514e", "#e4e3df"
 C = {"ppo": "#2a78d6", "feature": "#eb6834", "step_type": "#1baf7a", "never": "#6250d6"}
 LEVEL = {0: "#c9c8c2", 1: "#86b6ef", 2: "#1c5cab"}

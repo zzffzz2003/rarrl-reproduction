@@ -184,7 +184,7 @@ class SimulatorTests(unittest.TestCase):
         keys = ("NAV_RISK", "TASK_RISK", "LOCAL_UNCERTAINTY", "EFFECTIVENESS", "COST_RANGES", "RESERVE")
         saved = {k: getattr(simulator, k) for k in keys}
         try:
-            profile = json.loads((Path(__file__).parents[1] / "profiles" / "c1_profile.json").read_text())
+            profile = json.loads((Path(__file__).parent / "example_profile.json").read_text())
             simulator.apply_profile(profile)
             self.assertEqual(simulator.TASK_RISK["deliver"], tuple(profile["TASK_RISK"]["deliver"]))
             self.assertEqual(simulator.RESERVE, tuple(r[1] for r in profile["COST_RANGES"]))

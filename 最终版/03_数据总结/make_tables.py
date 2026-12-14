@@ -92,26 +92,8 @@ for r in read(S1 / "预算突降/shock_metrics.csv"):
     d[(r["task"], r["policy"], r["mode"])].append(float(r["success"]))
 save("T03_stage1_budget_shock", [{"task": t, "policy": p, "no_shock_%": pct(np.mean(v)), "shock_%": pct(np.mean(d[(t, p, "shock")]))} for (t, p, m), v in d.items() if m == "plain"])
 
-# ---------- stage 2 ----------
-def c2(folder, name, base):
-    rows_ = jl(*sorted((RAW / "阶段2_3D取放任务" / folder).glob("run_*.jsonl")))
-    by = defaultdict(dict)
-    for r in rows_:
-        by[r["policy"]][r["task"]] = r
-    out = []
-    for p, v in by.items():
-        rs = list(v.values()); s = [r["success"] for r in rs]; _, lo, hi = boot(s)
-        row = {"policy": p, "n": len(rs), "success_%": pct(np.mean(s)), "ci95": f"[{pct(lo)}, {pct(hi)}]", "calls": round(np.mean([r["calls"] for r in rs]), 2),
-               "tokens": round(np.mean([r["tokens"] for r in rs])), "seconds": round(np.mean([r["wall_seconds"] for r in rs]), 1), "over_budget_%": pct(np.mean([r["overspent"] for r in rs]))}
-        if p != base:
-            m, a, b = boot([float(by[base][t]["success"]) - float(v[t]["success"]) for t in v])
-            row["ppo100_minus_this_pp"] = f"{100*m:+.1f} [{100*a:+.1f}, {100*b:+.1f}]"
-        out.append(row)
-    save(name, out)
-c2("C2", "T04_stage2_C2_3D", "ppo100"); c2("C2_TIGHT", "T05_stage2_C2_tight_3D", "ppo100")
-
-# ---------- stage 3: calibration ----------
-S3, W3 = RES / "阶段3_厨房任务", RAW / "阶段3_厨房任务"
+# ---------- stage 2: calibration ----------
+S3, W3 = RES / "阶段2_厨房任务", RAW / "阶段2_厨房任务"
 cal = [r for r in jl(*sorted((W3 / "3D实测").glob("calib_*.jsonl"))) if "segments" in r]
 cues = jl(W3 / "3D实测/cues.jsonl")
 def tok(r): return sum(s["tokens_in"] + s["tokens_out"] for s in r["segments"])
@@ -137,7 +119,7 @@ for r in cal:
         if s["level"] and s["tokens_in"]: calls[s["level"]].append((s["tokens_in"] + s["tokens_out"], s["seconds"], s["tokens_reasoning"]))
 save("T08_cost_per_call", [{"level": l, "calls": len(v), "tokens_mean": round(np.mean([x[0] for x in v])), "reasoning_tokens_mean": round(np.mean([x[2] for x in v])), "seconds_mean": round(np.mean([x[1] for x in v]), 2)} for l, v in sorted(calls.items())])
 
-# ---------- stage 3: abstract ----------
+# ---------- stage 2: abstract ----------
 A3 = S3 / "抽象环境_52次训练"
 def agg(prefix, split="test"):
     d = defaultdict(list)
@@ -190,7 +172,7 @@ for a_, b_, f in (("medium", "low", "robust_medium_on_low"), ("low", "medium", "
     rows.append({"train": a_, "test": b_, **{p: pct(v[p]["success"]) for p in v if isinstance(v[p], dict) and "success" in v[p]}})
 save("T16_cross_frequency", rows)
 
-# ---------- stage 3: 3D evaluation ----------
+# ---------- stage 2: 3D evaluation ----------
 E = W3 / "3D评估"
 ev = [r for r in jl(*sorted(E.glob("eval_*.jsonl")), *sorted(E.glob("evalx_*.jsonl"))) if "decisions" in r]
 new = [r for r in jl(*sorted(E.glob("evalnew_*.jsonl"))) if "decisions" in r]

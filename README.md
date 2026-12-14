@@ -36,20 +36,19 @@
 
 仓库根目录另有本组的 proposal、最初的实验规划、论文原文，以及课程说明和范例材料。
 
-## 3. 四个阶段
+## 3. 三个阶段
 
 | 阶段 | 做了什么 | 结果 |
 |---|---|---|
 | 0 四阶段配送 | proposal 里的小任务，可以算出精确最优解，用来检验算法 | PPO 离最优解 0.1–0.6 个百分点，表格 Q-learning 离最优解 0.6–1.4 个 |
 | 1 复现 RARRL | 按论文重建两个抽象任务，预算是硬上限 | PPO 比阈值规则高 9.9 和 7.5 个百分点（论文 10.2 和 9.2） |
-| 2 第一次 3D 测试 | 100 个 ALFRED 取放任务，真实 LLM，冻结的调度器 | PPO 两个种子 62% 和 57%，从不推理 49%，阈值规则 57%：没有稳定胜过规则 |
-| 3 厨房任务 | 重新设计：3D 实测 → 校准模拟器 → 训练 → 冻结后放回 3D | 见第 1 节 |
+| **2 厨房任务（主实验）** | 3D 实测 → 校准模拟器 → 训练 → 冻结后放回 3D | 见第 1 节 |
 
-阶段 2 没有拉开差距，是因为每回合只有 5 个决策点，哪一步危险一眼就能看出来，手写规则已经接近最优。所以阶段 3 改做厨房任务：决策点更多，风险随场景变化，预算不够处处推理。
+为什么做厨房任务：早期在 100 个 ALFRED 取放任务上试过，PPO（两个种子 62% 和 57%）好过从不推理（49%），但没有稳定胜过阈值规则（57%）。那里每回合只有 5 个决策点，哪一步危险一眼就能看出来，手写规则已经接近最优。厨房任务的决策点更多，风险随场景变化，预算不够处处推理。取放任务的程序和结果没有保留在当前版本里。
 
-预算突降、消融、紧预算 3D、工具可靠性和 3D 导航等补充实验也已完成，结果在最终版的 `01_程序运行结果/` 里。原计划的「用 3D 回合继续训练调度器」没有做。
+预算突降、消融、工具可靠性和 3D 导航等补充实验的结果在 [`01_程序运行结果/`](最终版/01_程序运行结果/) 里。
 
-## 4. 方法（阶段 3）
+## 4. 方法（厨房任务）
 
 - **任务：**5 道菜拆成 18 段操作，每回合做 3–4 道菜，大约 12 段。28 个厨房，19 个用于训练，9 个只用于测试。有 5 种真隐患（例如微波炉里有叉子、锅是脏的）和 3 种看起来像但无害的诱饵。
 - **三个档位：**
@@ -85,18 +84,18 @@ python -B train.py --output runs/my-run --steps 1048576 --seed 100 --width 64 --
 python -B compare.py --run runs/my-run
 ```
 
-**阶段 3 训练**（每次约 7 分钟）：
+**厨房任务训练**（每次约 7 分钟）：
 
 ```bash
-cd 最终版/05_程序代码/阶段3_厨房/scheduler2
+cd 最终版/05_程序代码/阶段2_厨房/scheduler2
 SCHED_SIM=breakfast3d python -B run.py --output runs/my-kitchen --seed 100
 ```
 
-**阶段 3 的 3D 评估**在云机器上运行，代码在 `最终版/05_程序代码/阶段3_厨房/code3d_seg/`，说明见其中的 [`说明.md`](最终版/05_程序代码/阶段3_厨房/code3d_seg/说明.md)。
+**厨房任务的 3D 评估**在云机器上运行，代码在 `最终版/05_程序代码/阶段2_厨房/code3d_seg/`，说明见其中的 [`说明.md`](最终版/05_程序代码/阶段2_厨房/code3d_seg/说明.md)。
 
 ## 6. 3D 环境的安装
 
-**软件：**[AI2-THOR](https://ai2thor.allenai.org/) 5.0.0（艾伦人工智能研究所开发、基于 Unity 的家居 3D 仿真器）+ [ALFRED](https://github.com/askforalfred/alfred) 的任务定义 + OpenAI API（`gpt-6-luna`）。
+**软件：**[AI2-THOR](https://ai2thor.allenai.org/) 5.0.0（艾伦人工智能研究所开发、基于 Unity 的家居 3D 仿真器）+ OpenAI API（`gpt-6-luna`）。
 
 AI2-THOR 需要带 NVIDIA 显卡的 Linux 机器。我们在 Google Cloud 上租了一台：g2-standard-4 + 1 块 NVIDIA L4，Ubuntu 22.04，系统镜像为 `common-cu129-ubuntu-2204-nvidia-580`。完整过程和踩过的坑见 [`最终版/06_参考资料/过程文档/云机器配置记录.md`](最终版/06_参考资料/过程文档/云机器配置记录.md)，要点如下：
 
@@ -112,19 +111,11 @@ sudo apt-get install -y libnvidia-gl-580-server xserver-xorg-core xserver-xorg-v
 sudo ~/thor-venv/bin/ai2thor-xorg start
 DISPLAY=:0 glxinfo -B | grep renderer      # 应显示 NVIDIA L4
 
-# 4) ALFRED 任务定义（只需要 json 部分，约 36 MB）
-sudo apt-get install -y p7zip-full
-mkdir -p ~/alfred && cd ~/alfred
-curl -L -o json_2.1.0.7z https://ai2-vision-alfred.s3-us-west-2.amazonaws.com/json_2.1.0.7z
-7z x json_2.1.0.7z
-
-# 5) OpenAI key：存入只有自己能读的文件，不要写进代码或仓库
+# 4) OpenAI key：存入只有自己能读的文件，不要写进代码或仓库
 read -s -p "OpenAI key: " K && printf 'export OPENAI_API_KEY=%s\n' "$K" > ~/.openai_env && chmod 600 ~/.openai_env && unset K
 ```
 
 在 Python 中这样启动：`Controller(platform=Linux64, x_display="0", scene="FloorPlan1", width=300, height=300)`。实测每步约 9 毫秒，3D 部分的耗时主要花在 LLM 调用上。
-
-**兼容性说明：**ALFRED 原本基于 AI2-THOR 2.1.0。我们只借用它的任务定义（指令、场景、物体位置、完成条件），不重放专家动作。物体名称在新版中对不上，所以按物体类型对应位置；新版把微波炉、台灯等标为可移动物体，还原布局时需要保留它们，否则会被删除。处理后，验证集中有 383/436 个任务可以还原。
 
 ## 7. 与论文的主要差异
 
@@ -134,7 +125,7 @@ read -s -p "OpenAI key: " K && printf 'export OPENAI_API_KEY=%s\n' "$K" > ~/.ope
 | 预算 | 训练时软惩罚，评估时硬约束 | 训练和评估都用硬约束 |
 | LLM | GPT-4o-mini | GPT-6 Luna |
 | 推理的作用 | 假设推理只会降低失败率 | 实测发现，推理在简单步骤上会带来新的错误 |
-| 3D 任务 | ALFRED | ALFRED 取放任务，加上自己设计的厨房任务 |
+| 3D 任务 | ALFRED | 自己设计的厨房做菜任务 |
 
 ## 8. 局限
 
