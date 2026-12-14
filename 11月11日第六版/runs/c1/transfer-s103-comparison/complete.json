@@ -1,8 +1,0 @@
-{
-  "source_run": "runs\\c1\\transfer-s103",
-  "gamma": 0.99,
-  "cost_weight": 1.0,
-  "replays": 20,
-  "seconds": 172.6598221999593,
-  "api_calls": 0
-}

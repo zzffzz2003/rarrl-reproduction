@@ -4,7 +4,7 @@
 
 > *When should a robot think?* Calling an LLM planner helps a robot avoid surprises, but every call costs tokens and time, and can introduce new mistakes. We reproduce RARRL, a PPO scheduler that decides when to reason, then redesign the task as a 3D kitchen (AI2-THOR + GPT-6 Luna) where that decision really matters.
 
-**写 Report 或第一次看这个仓库，请直接打开 [`12月14号Report最终版/`](12月14号Report最终版/)**，从里面的 [`Report资料汇总.docx`](12月14号Report最终版/Report资料汇总.docx) 开始。结论、数据、图、代码和参考文献都在这个文件夹里。
+**写 Report 或第一次看这个仓库，请直接打开 [`最终版/`](最终版/)**，从里面的 [`Report资料汇总.docx`](最终版/Report资料汇总.docx) 开始。结论、数据、图、代码和参考文献都在这个文件夹里。
 
 ---
 
@@ -15,23 +15,26 @@
 3. **在 3D 里，PPO 与最强规则的成功率相当，花费明显更低。** 成功率 72% 对 67%，差距不显著；推理次数少 48%，token 少 25%，这两项都显著。
 4. **预算越紧、隐患越多，学出来的调度器越有用。** 预算减半时领先 12.7 个百分点，放宽到 4 倍时只领先 2.9 个。
 
-![不想与想的代价](12月14号Report最终版/04_图/fig03_think_vs_not.png)
+![不想与想的代价](最终版/04_图/fig03_think_vs_not.png)
 
-![3D 结果](12月14号Report最终版/04_图/fig07_3d_outcomes.png)
+![3D 结果](最终版/04_图/fig07_3d_outcomes.png)
 
 ## 2. 文件夹说明
 
-| 路径 | 内容 | 什么时候看 |
-|---|---|---|
-| **[`12月14号Report最终版/`](12月14号Report最终版/)** | **最终版**：运行结果、原始数据、数据总结、图、代码、参考文献，四个阶段都有 | **先看这个** |
-| [`11月13号PPT资料/`](11月13号PPT资料/) | 展示用的材料：PPT 规划、图和说明 | 做展示时 |
-| [`11月10日第五版/`](11月10日第五版/) | 阶段 1 的完整记录：复现 RARRL 的主实验 | 查阶段 1 的细节 |
-| [`11月11日第六版/`](11月11日第六版/) | 阶段 2 用的调度器：观测换成 3D 里能看到的特征，按 3D 实测校准 | 查阶段 2 的训练 |
-| [`3D环境/`](3D环境/) | 阶段 2 的 3D 代码和结果（C1、C1b、C1c、C2），云机器配置记录 | 查阶段 2 的 3D 部分 |
-| `reinforce learning proposal-*`、`实验规划.docx` | 本组的 proposal 和最初的实验规划 | |
-| `2603.16673v5 (1).pdf` 和其他 PDF | 论文原文、课程说明与课程范例材料 | |
+程序、数据和结果都在 **[`最终版/`](最终版/)** 一个文件夹里：
 
-第五版、第六版和 `3D环境/` 是较早阶段的原始记录，保留下来是为了能查到每个数字的来源。其中的主要结果已经收进最终版。**数字不一致时，以最终版为准。**
+| 路径 | 内容 |
+|---|---|
+| [`Report资料汇总.docx`](最终版/Report资料汇总.docx) | 结论、方法、全部数字、图的规划，**先看这个** |
+| [`01_程序运行结果/`](最终版/01_程序运行结果/) | 每次训练的配置、指标、曲线、权重，各阶段的结果报告 |
+| [`02_原始数据/`](最终版/02_原始数据/) | 3D 和模拟器的逐回合记录 |
+| [`03_数据总结/`](最终版/03_数据总结/) | 从原始数据重新计算的全部表格 |
+| [`04_图/`](最终版/04_图/) | 13 张英文图和作图脚本 |
+| [`05_程序代码/`](最终版/05_程序代码/) | 全部代码，每个阶段只有一套 |
+| [`06_参考资料/`](最终版/06_参考资料/) | 参考文献和实验过程文档 |
+| [`07_PPT资料/`](最终版/07_PPT资料/) | 展示用的规划和图 |
+
+仓库根目录另有本组的 proposal、最初的实验规划、论文原文，以及课程说明和范例材料。
 
 ## 3. 四个阶段
 
@@ -68,7 +71,7 @@
 **重新生成全部表格和图**（另需 matplotlib）：
 
 ```bash
-cd 12月14号Report最终版
+cd 最终版
 python 03_数据总结/make_tables.py
 python 04_图/make_figures.py
 ```
@@ -76,7 +79,7 @@ python 04_图/make_figures.py
 **阶段 1 训练与对比：**
 
 ```bash
-cd 12月14号Report最终版/05_程序代码/阶段1_抽象环境
+cd 最终版/05_程序代码/阶段1_抽象环境
 python -B -m unittest discover -s tests
 python -B train.py --output runs/my-run --steps 1048576 --seed 100 --width 64 --entropy-coef 0.003
 python -B compare.py --run runs/my-run
@@ -85,17 +88,17 @@ python -B compare.py --run runs/my-run
 **阶段 3 训练**（每次约 7 分钟）：
 
 ```bash
-cd 12月14号Report最终版/05_程序代码/阶段3_厨房/scheduler2
+cd 最终版/05_程序代码/阶段3_厨房/scheduler2
 SCHED_SIM=breakfast3d python -B run.py --output runs/my-kitchen --seed 100
 ```
 
-**阶段 3 的 3D 评估**在云机器上运行，代码在 `12月14号Report最终版/05_程序代码/阶段3_厨房/code3d_seg/`，说明见其中的 [`说明.md`](12月14号Report最终版/05_程序代码/阶段3_厨房/code3d_seg/说明.md)。
+**阶段 3 的 3D 评估**在云机器上运行，代码在 `最终版/05_程序代码/阶段3_厨房/code3d_seg/`，说明见其中的 [`说明.md`](最终版/05_程序代码/阶段3_厨房/code3d_seg/说明.md)。
 
 ## 6. 3D 环境的安装
 
 **软件：**[AI2-THOR](https://ai2thor.allenai.org/) 5.0.0（艾伦人工智能研究所开发、基于 Unity 的家居 3D 仿真器）+ [ALFRED](https://github.com/askforalfred/alfred) 的任务定义 + OpenAI API（`gpt-6-luna`）。
 
-AI2-THOR 需要带 NVIDIA 显卡的 Linux 机器。我们在 Google Cloud 上租了一台：g2-standard-4 + 1 块 NVIDIA L4，Ubuntu 22.04，系统镜像为 `common-cu129-ubuntu-2204-nvidia-580`。完整过程和踩过的坑见 [`3D环境/云机器配置记录.md`](3D环境/云机器配置记录.md)，要点如下：
+AI2-THOR 需要带 NVIDIA 显卡的 Linux 机器。我们在 Google Cloud 上租了一台：g2-standard-4 + 1 块 NVIDIA L4，Ubuntu 22.04，系统镜像为 `common-cu129-ubuntu-2204-nvidia-580`。完整过程和踩过的坑见 [`最终版/06_参考资料/过程文档/云机器配置记录.md`](最终版/06_参考资料/过程文档/云机器配置记录.md)，要点如下：
 
 ```bash
 # 1) Python 环境与 AI2-THOR（3D 引擎约 2 GB，首次启动时自动下载）
@@ -143,7 +146,7 @@ read -s -p "OpenAI key: " K && printf 'export OPENAI_API_KEY=%s\n' "$K" > ~/.ope
 
 ## 9. 参考论文
 
-Liu 等，*When Should a Robot Think? Resource-Aware Reasoning via Reinforcement Learning for Embodied Robotic Decision-Making*，[arXiv:2603.16673](https://arxiv.org/abs/2603.16673)。完整参考文献见 [`references.bib`](12月14号Report最终版/06_参考资料/references.bib)。
+Liu 等，*When Should a Robot Think? Resource-Aware Reasoning via Reinforcement Learning for Embodied Robotic Decision-Making*，[arXiv:2603.16673](https://arxiv.org/abs/2603.16673)。完整参考文献见 [`references.bib`](最终版/06_参考资料/references.bib)。
 
 ## 10. 成员与分工
 

@@ -10,7 +10,7 @@ __pycache__/
 *.pem
 id_rsa*
 
-# Earlier iterations kept locally only (the repository keeps versions 5 and 6 and the 3D stage)
+# Earlier iterations kept locally only (everything needed is in 最终版/)
 /11月9日晚23点第一版/
 /11月10日第二版/
 /11月10日第三版/
@@ -21,3 +21,11 @@ id_rsa*
 /refine-logs/
 /.planning/
 /MANIFEST.md
+/11月10日第五版/
+/11月11日第六版/
+/11月12号第一版/
+/11月13号PPT资料/
+/11月13号PPT内容总结.md
+/11月13号导航实验第一版/
+/11月13号菜谱实验第一版/
+/3D环境/
