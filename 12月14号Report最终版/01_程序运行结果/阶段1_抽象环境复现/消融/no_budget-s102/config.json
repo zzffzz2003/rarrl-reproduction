@@ -1,0 +1,37 @@
+{
+  "tasks": [
+    "task_decomposition",
+    "structured_navigation"
+  ],
+  "seed": 102,
+  "steps_per_task": 1048576,
+  "num_envs": 8,
+  "ppo": {
+    "width": 64,
+    "horizon": 64,
+    "lr": 0.0003,
+    "gamma": 0.99,
+    "gae": 0.95,
+    "clip": 0.2,
+    "epochs": 4,
+    "minibatch": 128,
+    "value_coef": 0.5,
+    "entropy_coef": 0.003
+  },
+  "cost_weight": 1.0,
+  "cost_scale": 400,
+  "horizon": 50,
+  "test_replays": 20,
+  "observation": "no_budget",
+  "levels": null,
+  "profile": {},
+  "evaluation": "greedy (ppo) and sampled (ppo_sampled)",
+  "scenario_counts": {
+    "train": 1000,
+    "validation": 200,
+    "test": 200
+  },
+  "device": "cpu",
+  "reasoning": "symbolic",
+  "api_calls": 0
+}

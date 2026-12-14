@@ -1,0 +1,57 @@
+[AI2-THOR WARNING] There has been an update to ProcTHOR-10K that must be used with AI2-THOR version 5.0+. To use the new version of ProcTHOR-10K, please update AI2-THOR to version 5.0+ by running:
+    pip install --upgrade ai2thor
+Alternatively, to downgrade to the old version of ProcTHOR-10K, run:
+   prior.load_dataset("procthor-10k", revision="ab3cacd0fc17754d4c080a3fd50b18395fae8647")
+Loading train:   0%|          | 0/10000 [00:00<?, ?it/s]Loading train:   5%|▌         | 505/10000 [00:00<00:01, 5037.03it/s]Loading train:  10%|█         | 1009/10000 [00:00<00:01, 4644.31it/s]Loading train:  15%|█▌        | 1512/10000 [00:00<00:01, 4810.48it/s]Loading train:  20%|██        | 2047/10000 [00:00<00:01, 5013.02it/s]Loading train:  26%|██▌       | 2579/10000 [00:00<00:01, 5120.09it/s]Loading train:  31%|███       | 3093/10000 [00:00<00:01, 5100.50it/s]Loading train:  36%|███▌      | 3604/10000 [00:00<00:01, 4814.41it/s]Loading train:  41%|████▏     | 4137/10000 [00:00<00:01, 4970.31it/s]Loading train:  47%|████▋     | 4677/10000 [00:00<00:01, 5099.07it/s]Loading train:  52%|█████▏    | 5190/10000 [00:01<00:00, 5090.96it/s]Loading train:  57%|█████▋    | 5707/10000 [00:01<00:00, 5111.33it/s]Loading train:  62%|██████▏   | 6220/10000 [00:01<00:00, 5093.85it/s]Loading train:  67%|██████▋   | 6731/10000 [00:01<00:00, 5053.84it/s]Loading train:  72%|███████▏  | 7244/10000 [00:01<00:00, 5075.74it/s]Loading train:  78%|███████▊  | 7753/10000 [00:01<00:00, 5039.75it/s]Loading train:  83%|████████▎ | 8271/10000 [00:01<00:00, 5077.73it/s]Loading train:  88%|████████▊ | 8782/10000 [00:01<00:00, 5086.70it/s]Loading train:  93%|█████████▎| 9291/10000 [00:01<00:00, 4996.08it/s]Loading train:  98%|█████████▊| 9792/10000 [00:01<00:00, 4862.66it/s]Loading train: 100%|██████████| 10000/10000 [00:02<00:00, 4989.10it/s]
+Loading val:   0%|          | 0/1000 [00:00<?, ?it/s]Loading val:  53%|█████▎    | 532/1000 [00:00<00:00, 5315.38it/s]Loading val: 100%|██████████| 1000/1000 [00:00<00:00, 5306.61it/s]
+Loading test:   0%|          | 0/1000 [00:00<?, ?it/s]Loading test:  50%|████▉     | 495/1000 [00:00<00:00, 4944.84it/s]Loading test: 100%|██████████| 1000/1000 [00:00<00:00, 5175.27it/s]
+house 1: measured 2 hops in 35s
+house 3: measured 3 hops in 38s
+house 4: measured 3 hops in 35s
+house 7: measured 2 hops in 18s
+house 8: measured 5 hops in 49s
+house 10: measured 4 hops in 54s
+house 13: measured 2 hops in 11s
+house 15: measured 1 hops in 14s
+house 16: measured 5 hops in 48s
+house 17: measured 5 hops in 56s
+house 18: measured 0 hops in 0s
+house 19: measured 3 hops in 41s
+house 20: measured 2 hops in 16s
+house 22: measured 4 hops in 51s
+house 25: measured 7 hops in 70s
+house 28: measured 3 hops in 28s
+house 31: measured 1 hops in 12s
+house 35: measured 3 hops in 27s
+house 37: measured 6 hops in 60s
+house 42: measured 3 hops in 27s
+house 43: measured 3 hops in 36s
+house 46: measured 2 hops in 20s
+house 48: measured 2 hops in 24s
+house 51: measured 1 hops in 8s
+house 55: measured 3 hops in 26s
+house 56: measured 2 hops in 19s
+house 57: measured 7 hops in 47s
+house 59: measured 4 hops in 31s
+house 63: measured 9 hops in 80s
+house 65: measured 1 hops in 7s
+house 67: measured 5 hops in 37s
+house 69: measured 2 hops in 20s
+house 71: measured 3 hops in 21s
+house 72: measured 6 hops in 40s
+house 73: measured 1 hops in 14s
+house 77: measured 5 hops in 42s
+house 78: measured 8 hops in 87s
+house 80: measured 1 hops in 4s
+house 82: measured 0 hops in 0s
+house 83: measured 2 hops in 15s
+house 84: measured 5 hops in 39s
+house 86: measured 1 hops in 7s
+house 89: measured 3 hops in 24s
+house 90: measured 6 hops in 47s
+house 92: measured 5 hops in 46s
+house 93: measured 4 hops in 26s
+house 94: measured 6 hops in 38s
+house 95: measured 2 hops in 12s
+house 98: measured 10 hops in 103s
+house 99: measured 2 hops in 14s

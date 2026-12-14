@@ -1,0 +1,57 @@
+[AI2-THOR WARNING] There has been an update to ProcTHOR-10K that must be used with AI2-THOR version 5.0+. To use the new version of ProcTHOR-10K, please update AI2-THOR to version 5.0+ by running:
+    pip install --upgrade ai2thor
+Alternatively, to downgrade to the old version of ProcTHOR-10K, run:
+   prior.load_dataset("procthor-10k", revision="ab3cacd0fc17754d4c080a3fd50b18395fae8647")
+Loading train:   0%|          | 0/10000 [00:00<?, ?it/s]Loading train:   5%|▌         | 549/10000 [00:00<00:01, 5482.02it/s]Loading train:  11%|█         | 1098/10000 [00:00<00:01, 5338.59it/s]Loading train:  16%|█▋        | 1647/10000 [00:00<00:01, 5402.45it/s]Loading train:  22%|██▏       | 2222/10000 [00:00<00:01, 5533.59it/s]Loading train:  28%|██▊       | 2783/10000 [00:00<00:01, 5556.94it/s]Loading train:  33%|███▎      | 3339/10000 [00:00<00:01, 5557.68it/s]Loading train:  39%|███▉      | 3895/10000 [00:00<00:01, 5479.34it/s]Loading train:  44%|████▍     | 4448/10000 [00:00<00:01, 5494.66it/s]Loading train:  50%|████▉     | 4998/10000 [00:00<00:00, 5474.71it/s]Loading train:  55%|█████▌    | 5546/10000 [00:01<00:00, 5374.66it/s]Loading train:  61%|██████    | 6092/10000 [00:01<00:00, 5399.16it/s]Loading train:  66%|██████▋   | 6641/10000 [00:01<00:00, 5425.54it/s]Loading train:  72%|███████▏  | 7184/10000 [00:01<00:00, 5388.75it/s]Loading train:  77%|███████▋  | 7724/10000 [00:01<00:00, 5356.38it/s]Loading train:  83%|████████▎ | 8294/10000 [00:01<00:00, 5457.33it/s]Loading train:  88%|████████▊ | 8843/10000 [00:01<00:00, 5464.83it/s]Loading train:  94%|█████████▍| 9391/10000 [00:01<00:00, 5468.77it/s]Loading train:  99%|█████████▉| 9940/10000 [00:01<00:00, 5473.74it/s]Loading train: 100%|██████████| 10000/10000 [00:01<00:00, 5455.81it/s]
+Loading val:   0%|          | 0/1000 [00:00<?, ?it/s]Loading val:  57%|█████▊    | 575/1000 [00:00<00:00, 5735.63it/s]Loading val: 100%|██████████| 1000/1000 [00:00<00:00, 5683.16it/s]
+Loading test:   0%|          | 0/1000 [00:00<?, ?it/s]Loading test:  57%|█████▋    | 569/1000 [00:00<00:00, 5676.69it/s]Loading test: 100%|██████████| 1000/1000 [00:00<00:00, 5709.43it/s]
+house 1: regions 128 route 15 straight 14/15 astar 15/15 greedy_graph False 16.0s
+house 3: regions 54 route 11 straight 10/11 astar 11/11 greedy_graph False 6.2s
+house 4: regions 33 route 14 straight 12/14 astar 14/14 greedy_graph True 6.1s
+house 7: regions 27 route 10 straight 10/10 astar 10/10 greedy_graph False 3.2s
+house 8: regions 243 route 28 straight 28/28 astar 28/28 greedy_graph False 20.2s
+house 10: regions 63 route 16 straight 16/16 astar 16/16 greedy_graph False 7.3s
+house 13: regions 89 route 22 straight 21/22 astar 22/22 greedy_graph False 7.9s
+house 15: regions 68 route 14 straight 14/14 astar 14/14 greedy_graph False 6.0s
+house 16: regions 92 route 20 straight 18/20 astar 20/20 greedy_graph False 11.6s
+house 17: regions 66 route 18 straight 17/18 astar 18/18 greedy_graph False 8.7s
+house 18: regions 49 route 11 straight 11/11 astar 11/11 greedy_graph False 3.8s
+house 19: regions 37 route 11 straight 11/11 astar 11/11 greedy_graph False 4.8s
+house 20: regions 81 route 19 straight 19/19 astar 19/19 greedy_graph False 7.1s
+house 22: regions 89 route 22 straight 21/22 astar 22/22 greedy_graph False 13.6s
+house 25: regions 129 route 29 straight 28/29 astar 29/29 greedy_graph False 15.8s
+house 28: regions 54 route 11 straight 10/11 astar 11/11 greedy_graph False 6.1s
+house 31: regions 63 route 15 straight 15/15 astar 15/15 greedy_graph False 7.2s
+house 35: regions 36 route 14 straight 13/14 astar 14/14 greedy_graph False 5.3s
+house 37: regions 90 route 21 straight 20/21 astar 21/21 greedy_graph False 10.3s
+house 42: regions 85 route 19 straight 19/19 astar 19/19 greedy_graph False 9.7s
+house 43: regions 35 route 13 straight 13/13 astar 13/13 greedy_graph False 8.0s
+house 46: regions 44 route 14 straight 14/14 astar 14/14 greedy_graph False 5.9s
+house 48: regions 57 route 15 straight 15/15 astar 15/15 greedy_graph False 6.9s
+house 51: regions 52 route 16 straight 16/16 astar 16/16 greedy_graph False 9.2s
+house 55: regions 87 route 23 straight 22/23 astar 23/23 greedy_graph False 13.0s
+house 56: regions 39 route 13 straight 13/13 astar 13/13 greedy_graph False 4.6s
+house 57: regions 149 route 28 straight 28/28 astar 28/28 greedy_graph False 19.7s
+house 59: regions 50 route 14 straight 14/14 astar 14/14 greedy_graph False 5.7s
+house 63: regions 59 route 20 straight 19/20 astar 20/20 greedy_graph False 9.1s
+house 65: regions 99 route 13 straight 13/13 astar 13/13 greedy_graph False 7.3s
+house 67: regions 55 route 13 straight 13/13 astar 13/13 greedy_graph False 5.8s
+house 69: regions 74 route 17 straight 16/17 astar 17/17 greedy_graph False 7.1s
+house 71: regions 175 route 21 straight 20/21 astar 21/21 greedy_graph False 14.8s
+house 72: regions 160 route 33 straight 33/33 astar 33/33 greedy_graph False 23.3s
+house 73: regions 38 route 10 straight 10/10 astar 10/10 greedy_graph False 3.6s
+house 77: regions 44 route 13 straight 11/13 astar 13/13 greedy_graph False 4.8s
+house 78: regions 94 route 32 straight 31/32 astar 32/32 greedy_graph False 21.9s
+house 80: regions 77 route 12 straight 12/12 astar 12/12 greedy_graph False 4.6s
+house 82: regions 74 route 12 straight 12/12 astar 12/12 greedy_graph False 5.7s
+house 83: regions 59 route 10 straight 9/10 astar 10/10 greedy_graph True 5.3s
+house 84: regions 44 route 13 straight 11/13 astar 13/13 greedy_graph False 5.3s
+house 86: regions 47 route 16 straight 16/16 astar 16/16 greedy_graph False 5.4s
+house 89: regions 44 route 16 straight 16/16 astar 16/16 greedy_graph False 4.7s
+house 90: regions 84 route 20 straight 19/20 astar 20/20 greedy_graph False 8.6s
+house 92: regions 138 route 19 straight 19/19 astar 19/19 greedy_graph False 13.0s
+house 93: regions 98 route 18 straight 18/18 astar 18/18 greedy_graph False 9.9s
+house 94: regions 44 route 14 straight 14/14 astar 14/14 greedy_graph False 6.6s
+house 95: regions 49 route 11 straight 11/11 astar 11/11 greedy_graph False 4.5s
+house 98: regions 157 route 22 straight 22/22 astar 22/22 greedy_graph False 16.1s
+house 99: regions 163 route 32 straight 31/32 astar 32/32 greedy_graph False 20.6s

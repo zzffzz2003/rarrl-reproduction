@@ -1,0 +1,4424 @@
+{
+ "metadata_keys": [
+  "assetId",
+  "axisAlignedBoundingBox",
+  "breakable",
+  "canBeUsedUp",
+  "canFillWithLiquid",
+  "controlledObjects",
+  "cookable",
+  "dirtyable",
+  "distance",
+  "fillLiquid",
+  "isBroken",
+  "isColdSource",
+  "isCooked",
+  "isDirty",
+  "isFilledWithLiquid",
+  "isHeatSource",
+  "isInteractable",
+  "isMoving",
+  "isOpen",
+  "isPickedUp",
+  "isSliced",
+  "isToggled",
+  "isUsedUp",
+  "mass",
+  "moveable",
+  "name",
+  "objectId",
+  "objectOrientedBoundingBox",
+  "objectType",
+  "openable",
+  "openness",
+  "parentReceptacles",
+  "pickupable",
+  "position",
+  "receptacle",
+  "receptacleObjectIds",
+  "rotation",
+  "salientMaterials",
+  "sliceable",
+  "temperature",
+  "toggleable",
+  "visible"
+ ],
+ "scenes": {
+  "FloorPlan1": [
+   "Apple",
+   "Book",
+   "Bottle",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "CreditCard",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "HousePlant",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PaperTowelRoll",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Shelf",
+   "ShelvingUnit",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Statue",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Vase",
+   "Window",
+   "WineBottle"
+  ],
+  "FloorPlan2": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CellPhone",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Kettle",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan3": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "HousePlant",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PaperTowelRoll",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "SideTable",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window",
+   "WineBottle"
+  ],
+  "FloorPlan4": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "HousePlant",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan5": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "HousePlant",
+   "Kettle",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PaperTowelRoll",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Shelf",
+   "ShelvingUnit",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Statue",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Vase"
+  ],
+  "FloorPlan6": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PaperTowelRoll",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan7": [
+   "Apple",
+   "Book",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "HousePlant",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Shelf",
+   "ShelvingUnit",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Statue",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Vase",
+   "Window",
+   "WineBottle"
+  ],
+  "FloorPlan8": [
+   "Apple",
+   "Bottle",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "HousePlant",
+   "Kettle",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "Pen",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "SprayBottle",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan9": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan10": [
+   "Apple",
+   "Bottle",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CellPhone",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "CreditCard",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "HousePlant",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PaperTowelRoll",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Shelf",
+   "ShelvingUnit",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Statue",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Vase",
+   "Window"
+  ],
+  "FloorPlan11": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PaperTowelRoll",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan12": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan13": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "Curtains",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PaperTowelRoll",
+   "Pencil",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window",
+   "WineBottle"
+  ],
+  "FloorPlan14": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DishSponge",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan15": [
+   "Apple",
+   "Blinds",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageBag",
+   "GarbageCan",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window",
+   "WineBottle"
+  ],
+  "FloorPlan16": [
+   "Apple",
+   "Bottle",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "HousePlant",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PaperTowelRoll",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window",
+   "WineBottle"
+  ],
+  "FloorPlan17": [
+   "Apple",
+   "Bottle",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CellPhone",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Shelf",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "SprayBottle",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window",
+   "WineBottle"
+  ],
+  "FloorPlan18": [
+   "Apple",
+   "Blinds",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageBag",
+   "GarbageCan",
+   "HousePlant",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PaperTowelRoll",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "Safe",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Vase",
+   "Window"
+  ],
+  "FloorPlan19": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato"
+  ],
+  "FloorPlan20": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Shelf",
+   "ShelvingUnit",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Vase",
+   "Window",
+   "WineBottle"
+  ],
+  "FloorPlan21": [
+   "AluminumFoil",
+   "Apple",
+   "Blinds",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageBag",
+   "GarbageCan",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mirror",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Shelf",
+   "SideTable",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan22": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "CreditCard",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan23": [
+   "Apple",
+   "Blinds",
+   "Bottle",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "Pen",
+   "Pencil",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Shelf",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window",
+   "WineBottle"
+  ],
+  "FloorPlan24": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PaperTowelRoll",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan25": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "Stool",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan26": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan27": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "Curtains",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "WineBottle"
+  ],
+  "FloorPlan28": [
+   "Apple",
+   "Blinds",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DiningTable",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Shelf",
+   "SideTable",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ],
+  "FloorPlan29": [
+   "Apple",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "Chair",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DishSponge",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "Kettle",
+   "Knife",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato"
+  ],
+  "FloorPlan30": [
+   "Apple",
+   "Bottle",
+   "Bowl",
+   "Bread",
+   "ButterKnife",
+   "Cabinet",
+   "CellPhone",
+   "CoffeeMachine",
+   "CounterTop",
+   "Cup",
+   "DishSponge",
+   "Drawer",
+   "Egg",
+   "Faucet",
+   "Floor",
+   "Fork",
+   "Fridge",
+   "GarbageCan",
+   "HousePlant",
+   "Kettle",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "LightSwitch",
+   "Microwave",
+   "Mirror",
+   "Mug",
+   "Pan",
+   "PepperShaker",
+   "Plate",
+   "Pot",
+   "Potato",
+   "SaltShaker",
+   "Sink",
+   "SinkBasin",
+   "SoapBottle",
+   "Spatula",
+   "Spoon",
+   "StoveBurner",
+   "StoveKnob",
+   "Toaster",
+   "Tomato",
+   "Window"
+  ]
+ },
+ "types": {
+  "AluminumFoil": {
+   "scenes": 1,
+   "count": 3,
+   "flags": {
+    "pickupable": 3
+   },
+   "materials": {
+    "Metal": 3,
+    "Paper": 3
+   },
+   "parents": {
+    "Shelf": 3
+   },
+   "states": {
+    "isBroken": {
+     "False": 3
+    },
+    "isSliced": {
+     "False": 3
+    },
+    "isCooked": {
+     "False": 3
+    },
+    "isToggled": {
+     "False": 3
+    },
+    "isOpen": {
+     "False": 3
+    },
+    "isDirty": {
+     "False": 3
+    },
+    "isFilledWithLiquid": {
+     "False": 3
+    },
+    "isUsedUp": {
+     "False": 3
+    },
+    "temperature": {
+     "RoomTemp": 3
+    }
+   },
+   "mass": [
+    0.8999999761581421,
+    0.8999999761581421
+   ]
+  },
+  "Apple": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "sliceable": 30
+   },
+   "materials": {
+    "Food": 30
+   },
+   "parents": {
+    "CounterTop": 16,
+    "Fridge": 5,
+    "Sink": 3,
+    "DiningTable": 6
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 25,
+     "Cold": 5
+    }
+   },
+   "mass": [
+    0.20000000298023224,
+    0.20000000298023224
+   ]
+  },
+  "Blinds": {
+   "scenes": 5,
+   "count": 5,
+   "flags": {
+    "openable": 5
+   },
+   "materials": {},
+   "parents": {},
+   "states": {
+    "isBroken": {
+     "False": 5
+    },
+    "isSliced": {
+     "False": 5
+    },
+    "isCooked": {
+     "False": 5
+    },
+    "isToggled": {
+     "False": 5
+    },
+    "isOpen": {
+     "False": 4,
+     "True": 1
+    },
+    "isDirty": {
+     "False": 5
+    },
+    "isFilledWithLiquid": {
+     "False": 5
+    },
+    "isUsedUp": {
+     "False": 5
+    },
+    "temperature": {
+     "RoomTemp": 5
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "Book": {
+   "scenes": 2,
+   "count": 2,
+   "flags": {
+    "pickupable": 2,
+    "openable": 2
+   },
+   "materials": {
+    "Paper": 2
+   },
+   "parents": {
+    "CounterTop": 2
+   },
+   "states": {
+    "isBroken": {
+     "False": 2
+    },
+    "isSliced": {
+     "False": 2
+    },
+    "isCooked": {
+     "False": 2
+    },
+    "isToggled": {
+     "False": 2
+    },
+    "isOpen": {
+     "False": 2
+    },
+    "isDirty": {
+     "False": 2
+    },
+    "isFilledWithLiquid": {
+     "False": 2
+    },
+    "isUsedUp": {
+     "False": 2
+    },
+    "temperature": {
+     "RoomTemp": 2
+    }
+   },
+   "mass": [
+    0.5,
+    0.5
+   ]
+  },
+  "Bottle": {
+   "scenes": 7,
+   "count": 7,
+   "flags": {
+    "pickupable": 7,
+    "breakable": 7,
+    "canFillWithLiquid": 7
+   },
+   "materials": {
+    "Glass": 7
+   },
+   "parents": {
+    "Shelf": 2,
+    "CounterTop": 3,
+    "DiningTable": 2
+   },
+   "states": {
+    "isBroken": {
+     "False": 7
+    },
+    "isSliced": {
+     "False": 7
+    },
+    "isCooked": {
+     "False": 7
+    },
+    "isToggled": {
+     "False": 7
+    },
+    "isOpen": {
+     "False": 7
+    },
+    "isDirty": {
+     "False": 7
+    },
+    "isFilledWithLiquid": {
+     "False": 7
+    },
+    "isUsedUp": {
+     "False": 7
+    },
+    "temperature": {
+     "RoomTemp": 7
+    }
+   },
+   "mass": [
+    0.20000000298023224,
+    0.20000000298023224
+   ]
+  },
+  "Bowl": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "receptacle": 30,
+    "breakable": 21,
+    "dirtyable": 30,
+    "canFillWithLiquid": 30
+   },
+   "materials": {
+    "Ceramic": 11,
+    "Glass": 10,
+    "Plastic": 9
+   },
+   "parents": {
+    "CounterTop": 18,
+    "DiningTable": 9,
+    "Cabinet": 3
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.4699999988079071,
+    0.4699999988079071
+   ]
+  },
+  "Bread": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "sliceable": 30
+   },
+   "materials": {
+    "Food": 30
+   },
+   "parents": {
+    "CounterTop": 21,
+    "DiningTable": 9
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.699999988079071,
+    0.699999988079071
+   ]
+  },
+  "ButterKnife": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30
+   },
+   "materials": {
+    "Metal": 30
+   },
+   "parents": {
+    "CounterTop": 24,
+    "Drawer": 2,
+    "DiningTable": 1,
+    "Sink": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.07999999821186066,
+    0.07999999821186066
+   ]
+  },
+  "Cabinet": {
+   "scenes": 30,
+   "count": 418,
+   "flags": {
+    "receptacle": 418,
+    "openable": 418
+   },
+   "materials": {},
+   "parents": {
+    "Floor": 26,
+    "Mug": 1,
+    "Cup": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 418
+    },
+    "isSliced": {
+     "False": 418
+    },
+    "isCooked": {
+     "False": 418
+    },
+    "isToggled": {
+     "False": 418
+    },
+    "isOpen": {
+     "False": 418
+    },
+    "isDirty": {
+     "False": 418
+    },
+    "isFilledWithLiquid": {
+     "False": 418
+    },
+    "isUsedUp": {
+     "False": 418
+    },
+    "temperature": {
+     "RoomTemp": 418
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "CellPhone": {
+   "scenes": 4,
+   "count": 4,
+   "flags": {
+    "pickupable": 4,
+    "breakable": 4,
+    "toggleable": 4
+   },
+   "materials": {
+    "Metal": 4,
+    "Glass": 4
+   },
+   "parents": {
+    "CounterTop": 2,
+    "Shelf": 1,
+    "DiningTable": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 4
+    },
+    "isSliced": {
+     "False": 4
+    },
+    "isCooked": {
+     "False": 4
+    },
+    "isToggled": {
+     "False": 4
+    },
+    "isOpen": {
+     "False": 4
+    },
+    "isDirty": {
+     "False": 4
+    },
+    "isFilledWithLiquid": {
+     "False": 4
+    },
+    "isUsedUp": {
+     "False": 4
+    },
+    "temperature": {
+     "RoomTemp": 4
+    }
+   },
+   "mass": [
+    0.1599999964237213,
+    0.1599999964237213
+   ]
+  },
+  "Chair": {
+   "scenes": 12,
+   "count": 20,
+   "flags": {
+    "receptacle": 20,
+    "moveable": 20
+   },
+   "materials": {
+    "Metal": 6,
+    "Plastic": 6,
+    "Wood": 14
+   },
+   "parents": {
+    "Floor": 20
+   },
+   "states": {
+    "isBroken": {
+     "False": 20
+    },
+    "isSliced": {
+     "False": 20
+    },
+    "isCooked": {
+     "False": 20
+    },
+    "isToggled": {
+     "False": 20
+    },
+    "isOpen": {
+     "False": 20
+    },
+    "isDirty": {
+     "False": 20
+    },
+    "isFilledWithLiquid": {
+     "False": 20
+    },
+    "isUsedUp": {
+     "False": 20
+    },
+    "temperature": {
+     "RoomTemp": 20
+    }
+   },
+   "mass": [
+    10.0,
+    10.0
+   ]
+  },
+  "CoffeeMachine": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "receptacle": 30,
+    "moveable": 30,
+    "breakable": 4,
+    "toggleable": 30,
+    "isHeatSource": 30
+   },
+   "materials": {
+    "Plastic": 30
+   },
+   "parents": {
+    "CounterTop": 27,
+    "DiningTable": 2
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    5.0,
+    5.0
+   ]
+  },
+  "CounterTop": {
+   "scenes": 30,
+   "count": 71,
+   "flags": {
+    "receptacle": 71
+   },
+   "materials": {},
+   "parents": {
+    "Plate": 2,
+    "Bowl": 1,
+    "Cup": 2,
+    "Pot": 2,
+    "Sink": 5,
+    "Pan": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 71
+    },
+    "isSliced": {
+     "False": 71
+    },
+    "isCooked": {
+     "False": 71
+    },
+    "isToggled": {
+     "False": 71
+    },
+    "isOpen": {
+     "False": 71
+    },
+    "isDirty": {
+     "False": 71
+    },
+    "isFilledWithLiquid": {
+     "False": 71
+    },
+    "isUsedUp": {
+     "False": 71
+    },
+    "temperature": {
+     "RoomTemp": 71
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "CreditCard": {
+   "scenes": 3,
+   "count": 3,
+   "flags": {
+    "pickupable": 3
+   },
+   "materials": {
+    "Plastic": 3
+   },
+   "parents": {
+    "CounterTop": 3
+   },
+   "states": {
+    "isBroken": {
+     "False": 3
+    },
+    "isSliced": {
+     "False": 3
+    },
+    "isCooked": {
+     "False": 3
+    },
+    "isToggled": {
+     "False": 3
+    },
+    "isOpen": {
+     "False": 3
+    },
+    "isDirty": {
+     "False": 3
+    },
+    "isFilledWithLiquid": {
+     "False": 3
+    },
+    "isUsedUp": {
+     "False": 3
+    },
+    "temperature": {
+     "RoomTemp": 3
+    }
+   },
+   "mass": [
+    0.005999999586492777,
+    0.005999999586492777
+   ]
+  },
+  "Cup": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "receptacle": 30,
+    "breakable": 22,
+    "dirtyable": 30,
+    "canFillWithLiquid": 30
+   },
+   "materials": {
+    "Glass": 11,
+    "Plastic": 5,
+    "Ceramic": 11,
+    "Paper": 3
+   },
+   "parents": {
+    "Cabinet": 6,
+    "CounterTop": 16,
+    "Sink": 3,
+    "DiningTable": 5
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.4000000059604645,
+    0.4000000059604645
+   ]
+  },
+  "Curtains": {
+   "scenes": 2,
+   "count": 2,
+   "flags": {},
+   "materials": {},
+   "parents": {},
+   "states": {
+    "isBroken": {
+     "False": 2
+    },
+    "isSliced": {
+     "False": 2
+    },
+    "isCooked": {
+     "False": 2
+    },
+    "isToggled": {
+     "False": 2
+    },
+    "isOpen": {
+     "False": 2
+    },
+    "isDirty": {
+     "False": 2
+    },
+    "isFilledWithLiquid": {
+     "False": 2
+    },
+    "isUsedUp": {
+     "False": 2
+    },
+    "temperature": {
+     "RoomTemp": 2
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "DiningTable": {
+   "scenes": 16,
+   "count": 21,
+   "flags": {
+    "receptacle": 21,
+    "moveable": 20
+   },
+   "materials": {
+    "Wood": 7,
+    "Fabric": 1,
+    "Metal": 10,
+    "Plastic": 17
+   },
+   "parents": {
+    "Floor": 20
+   },
+   "states": {
+    "isBroken": {
+     "False": 21
+    },
+    "isSliced": {
+     "False": 21
+    },
+    "isCooked": {
+     "False": 21
+    },
+    "isToggled": {
+     "False": 21
+    },
+    "isOpen": {
+     "False": 21
+    },
+    "isDirty": {
+     "False": 21
+    },
+    "isFilledWithLiquid": {
+     "False": 21
+    },
+    "isUsedUp": {
+     "False": 21
+    },
+    "temperature": {
+     "RoomTemp": 21
+    }
+   },
+   "mass": [
+    0.0,
+    85.0
+   ]
+  },
+  "DishSponge": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30
+   },
+   "materials": {
+    "Sponge": 30
+   },
+   "parents": {
+    "Sink": 13,
+    "CounterTop": 16
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.029999997466802597,
+    0.029999997466802597
+   ]
+  },
+  "Drawer": {
+   "scenes": 28,
+   "count": 174,
+   "flags": {
+    "receptacle": 174,
+    "openable": 174
+   },
+   "materials": {},
+   "parents": {
+    "Floor": 2
+   },
+   "states": {
+    "isBroken": {
+     "False": 174
+    },
+    "isSliced": {
+     "False": 174
+    },
+    "isCooked": {
+     "False": 174
+    },
+    "isToggled": {
+     "False": 174
+    },
+    "isOpen": {
+     "False": 174
+    },
+    "isDirty": {
+     "False": 174
+    },
+    "isFilledWithLiquid": {
+     "False": 174
+    },
+    "isUsedUp": {
+     "False": 174
+    },
+    "temperature": {
+     "RoomTemp": 174
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "Egg": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "breakable": 30,
+    "sliceable": 30
+   },
+   "materials": {
+    "Food": 30
+   },
+   "parents": {
+    "Fridge": 17,
+    "CounterTop": 6,
+    "Sink": 7,
+    "Floor": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "Cold": 17,
+     "RoomTemp": 13
+    }
+   },
+   "mass": [
+    0.054999999701976776,
+    0.054999999701976776
+   ]
+  },
+  "Faucet": {
+   "scenes": 30,
+   "count": 32,
+   "flags": {
+    "toggleable": 32
+   },
+   "materials": {},
+   "parents": {
+    "Sink": 8,
+    "CounterTop": 13
+   },
+   "states": {
+    "isBroken": {
+     "False": 32
+    },
+    "isSliced": {
+     "False": 32
+    },
+    "isCooked": {
+     "False": 32
+    },
+    "isToggled": {
+     "False": 32
+    },
+    "isOpen": {
+     "False": 32
+    },
+    "isDirty": {
+     "False": 32
+    },
+    "isFilledWithLiquid": {
+     "False": 32
+    },
+    "isUsedUp": {
+     "False": 32
+    },
+    "temperature": {
+     "RoomTemp": 32
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "Floor": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "receptacle": 30
+   },
+   "materials": {
+    "Wood": 7,
+    "Ceramic": 19,
+    "Stone": 5,
+    "Rubber": 1,
+    "Fabric": 1
+   },
+   "parents": {},
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 20,
+     "Cold": 10
+    }
+   },
+   "mass": [
+    1.0,
+    1.0
+   ]
+  },
+  "Fork": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30
+   },
+   "materials": {
+    "Metal": 30
+   },
+   "parents": {
+    "Drawer": 5,
+    "CounterTop": 17,
+    "DiningTable": 2,
+    "Sink": 5
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.03999999910593033,
+    0.03999999910593033
+   ]
+  },
+  "Fridge": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "receptacle": 30,
+    "openable": 30,
+    "isColdSource": 29
+   },
+   "materials": {},
+   "parents": {
+    "Floor": 27,
+    "Cabinet": 2,
+    "CounterTop": 1,
+    "Drawer": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "GarbageBag": {
+   "scenes": 3,
+   "count": 3,
+   "flags": {
+    "moveable": 3
+   },
+   "materials": {
+    "Plastic": 3
+   },
+   "parents": {
+    "Floor": 3
+   },
+   "states": {
+    "isBroken": {
+     "False": 3
+    },
+    "isSliced": {
+     "False": 3
+    },
+    "isCooked": {
+     "False": 3
+    },
+    "isToggled": {
+     "False": 3
+    },
+    "isOpen": {
+     "False": 3
+    },
+    "isDirty": {
+     "False": 3
+    },
+    "isFilledWithLiquid": {
+     "False": 3
+    },
+    "isUsedUp": {
+     "False": 3
+    },
+    "temperature": {
+     "RoomTemp": 3
+    }
+   },
+   "mass": [
+    3.499999761581421,
+    3.499999761581421
+   ]
+  },
+  "GarbageCan": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "receptacle": 30,
+    "moveable": 30
+   },
+   "materials": {
+    "Plastic": 21,
+    "Metal": 9
+   },
+   "parents": {
+    "Floor": 30
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.699999988079071,
+    0.699999988079071
+   ]
+  },
+  "HousePlant": {
+   "scenes": 10,
+   "count": 11,
+   "flags": {
+    "moveable": 11,
+    "canFillWithLiquid": 11
+   },
+   "materials": {
+    "Ceramic": 11,
+    "Organic": 11
+   },
+   "parents": {
+    "CounterTop": 9,
+    "DiningTable": 2
+   },
+   "states": {
+    "isBroken": {
+     "False": 11
+    },
+    "isSliced": {
+     "False": 11
+    },
+    "isCooked": {
+     "False": 11
+    },
+    "isToggled": {
+     "False": 11
+    },
+    "isOpen": {
+     "False": 11
+    },
+    "isDirty": {
+     "False": 11
+    },
+    "isFilledWithLiquid": {
+     "False": 11
+    },
+    "isUsedUp": {
+     "False": 11
+    },
+    "temperature": {
+     "RoomTemp": 11
+    }
+   },
+   "mass": [
+    3.0,
+    3.0
+   ]
+  },
+  "Kettle": {
+   "scenes": 15,
+   "count": 15,
+   "flags": {
+    "pickupable": 15,
+    "openable": 15,
+    "canFillWithLiquid": 15
+   },
+   "materials": {
+    "Metal": 15,
+    "Plastic": 15
+   },
+   "parents": {
+    "CounterTop": 10,
+    "Cabinet": 1,
+    "DiningTable": 1,
+    "StoveBurner": 3
+   },
+   "states": {
+    "isBroken": {
+     "False": 15
+    },
+    "isSliced": {
+     "False": 15
+    },
+    "isCooked": {
+     "False": 15
+    },
+    "isToggled": {
+     "False": 15
+    },
+    "isOpen": {
+     "False": 15
+    },
+    "isDirty": {
+     "False": 15
+    },
+    "isFilledWithLiquid": {
+     "False": 15
+    },
+    "isUsedUp": {
+     "False": 15
+    },
+    "temperature": {
+     "RoomTemp": 15
+    }
+   },
+   "mass": [
+    0.800000011920929,
+    0.800000011920929
+   ]
+  },
+  "Knife": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30
+   },
+   "materials": {
+    "Metal": 30,
+    "Plastic": 30
+   },
+   "parents": {
+    "Drawer": 5,
+    "CounterTop": 17,
+    "Sink": 4,
+    "DiningTable": 3
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.18000000715255737,
+    0.18000000715255737
+   ]
+  },
+  "Ladle": {
+   "scenes": 10,
+   "count": 11,
+   "flags": {
+    "pickupable": 11
+   },
+   "materials": {
+    "Metal": 11,
+    "Plastic": 11
+   },
+   "parents": {
+    "CounterTop": 9,
+    "DiningTable": 1,
+    "Drawer": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 11
+    },
+    "isSliced": {
+     "False": 11
+    },
+    "isCooked": {
+     "False": 11
+    },
+    "isToggled": {
+     "False": 11
+    },
+    "isOpen": {
+     "False": 11
+    },
+    "isDirty": {
+     "False": 11
+    },
+    "isFilledWithLiquid": {
+     "False": 11
+    },
+    "isUsedUp": {
+     "False": 11
+    },
+    "temperature": {
+     "RoomTemp": 11
+    }
+   },
+   "mass": [
+    0.07999999821186066,
+    0.07999999821186066
+   ]
+  },
+  "Lettuce": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "sliceable": 30
+   },
+   "materials": {
+    "Food": 30
+   },
+   "parents": {
+    "CounterTop": 10,
+    "Fridge": 8,
+    "Sink": 8,
+    "DiningTable": 4,
+    "Floor": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 22,
+     "Cold": 8
+    }
+   },
+   "mass": [
+    0.4699999988079071,
+    0.4699999988079071
+   ]
+  },
+  "LightSwitch": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "toggleable": 30
+   },
+   "materials": {},
+   "parents": {},
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "True": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "Microwave": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "receptacle": 30,
+    "moveable": 30,
+    "toggleable": 30,
+    "openable": 30,
+    "isHeatSource": 30
+   },
+   "materials": {
+    "Metal": 30,
+    "Glass": 30
+   },
+   "parents": {
+    "CounterTop": 17,
+    "DiningTable": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    6.999999523162842,
+    6.999999523162842
+   ]
+  },
+  "Mirror": {
+   "scenes": 2,
+   "count": 2,
+   "flags": {
+    "breakable": 2,
+    "dirtyable": 2
+   },
+   "materials": {},
+   "parents": {},
+   "states": {
+    "isBroken": {
+     "False": 2
+    },
+    "isSliced": {
+     "False": 2
+    },
+    "isCooked": {
+     "False": 2
+    },
+    "isToggled": {
+     "False": 2
+    },
+    "isOpen": {
+     "False": 2
+    },
+    "isDirty": {
+     "False": 2
+    },
+    "isFilledWithLiquid": {
+     "False": 2
+    },
+    "isUsedUp": {
+     "False": 2
+    },
+    "temperature": {
+     "RoomTemp": 2
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "Mug": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "receptacle": 30,
+    "breakable": 30,
+    "dirtyable": 30,
+    "canFillWithLiquid": 30
+   },
+   "materials": {
+    "Ceramic": 30
+   },
+   "parents": {
+    "CounterTop": 12,
+    "Sink": 7,
+    "CoffeeMachine": 4,
+    "DiningTable": 7,
+    "Cabinet": 3,
+    "SideTable": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    1.0,
+    1.0
+   ]
+  },
+  "Pan": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "receptacle": 30,
+    "dirtyable": 30
+   },
+   "materials": {
+    "Metal": 30
+   },
+   "parents": {
+    "CounterTop": 13,
+    "Cabinet": 4,
+    "DiningTable": 2,
+    "StoveBurner": 17
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.6700000166893005,
+    0.6700000166893005
+   ]
+  },
+  "PaperTowelRoll": {
+   "scenes": 10,
+   "count": 10,
+   "flags": {
+    "pickupable": 10
+   },
+   "materials": {
+    "Paper": 10
+   },
+   "parents": {
+    "CounterTop": 10
+   },
+   "states": {
+    "isBroken": {
+     "False": 10
+    },
+    "isSliced": {
+     "False": 10
+    },
+    "isCooked": {
+     "False": 10
+    },
+    "isToggled": {
+     "False": 10
+    },
+    "isOpen": {
+     "False": 10
+    },
+    "isDirty": {
+     "False": 10
+    },
+    "isFilledWithLiquid": {
+     "False": 10
+    },
+    "isUsedUp": {
+     "False": 10
+    },
+    "temperature": {
+     "RoomTemp": 10
+    }
+   },
+   "mass": [
+    0.2199999988079071,
+    0.2199999988079071
+   ]
+  },
+  "Pen": {
+   "scenes": 2,
+   "count": 2,
+   "flags": {
+    "pickupable": 2
+   },
+   "materials": {
+    "Plastic": 2,
+    "Metal": 2
+   },
+   "parents": {
+    "DiningTable": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 2
+    },
+    "isSliced": {
+     "False": 2
+    },
+    "isCooked": {
+     "False": 2
+    },
+    "isToggled": {
+     "False": 2
+    },
+    "isOpen": {
+     "False": 2
+    },
+    "isDirty": {
+     "False": 2
+    },
+    "isFilledWithLiquid": {
+     "False": 2
+    },
+    "isUsedUp": {
+     "False": 2
+    },
+    "temperature": {
+     "RoomTemp": 2
+    }
+   },
+   "mass": [
+    0.005999999586492777,
+    0.005999999586492777
+   ]
+  },
+  "Pencil": {
+   "scenes": 2,
+   "count": 2,
+   "flags": {
+    "pickupable": 2
+   },
+   "materials": {
+    "Wood": 2
+   },
+   "parents": {
+    "CounterTop": 1,
+    "DiningTable": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 2
+    },
+    "isSliced": {
+     "False": 2
+    },
+    "isCooked": {
+     "False": 2
+    },
+    "isToggled": {
+     "False": 2
+    },
+    "isOpen": {
+     "False": 2
+    },
+    "isDirty": {
+     "False": 2
+    },
+    "isFilledWithLiquid": {
+     "False": 2
+    },
+    "isUsedUp": {
+     "False": 2
+    },
+    "temperature": {
+     "RoomTemp": 2
+    }
+   },
+   "mass": [
+    0.005999999586492777,
+    0.005999999586492777
+   ]
+  },
+  "PepperShaker": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30
+   },
+   "materials": {
+    "Metal": 30,
+    "Glass": 30
+   },
+   "parents": {
+    "CounterTop": 27,
+    "DiningTable": 2,
+    "SideTable": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.14000000059604645,
+    0.23999997973442078
+   ]
+  },
+  "Plate": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "receptacle": 30,
+    "breakable": 30,
+    "dirtyable": 30
+   },
+   "materials": {
+    "Ceramic": 30
+   },
+   "parents": {
+    "Cabinet": 5,
+    "CounterTop": 14,
+    "Sink": 2,
+    "DiningTable": 7
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.6200000047683716,
+    0.6200000047683716
+   ]
+  },
+  "Pot": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "receptacle": 30,
+    "dirtyable": 30,
+    "canFillWithLiquid": 30
+   },
+   "materials": {
+    "Metal": 30
+   },
+   "parents": {
+    "CounterTop": 13,
+    "StoveBurner": 10,
+    "Cabinet": 3,
+    "DiningTable": 4,
+    "Sink": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.5699999928474426,
+    0.5699999928474426
+   ]
+  },
+  "Potato": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "sliceable": 30,
+    "cookable": 30
+   },
+   "materials": {
+    "Food": 30
+   },
+   "parents": {
+    "CounterTop": 18,
+    "Sink": 2,
+    "Fridge": 2,
+    "DiningTable": 8
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 28,
+     "Cold": 2
+    }
+   },
+   "mass": [
+    0.18000000715255737,
+    0.18000000715255737
+   ]
+  },
+  "Safe": {
+   "scenes": 1,
+   "count": 1,
+   "flags": {
+    "receptacle": 1,
+    "moveable": 1,
+    "openable": 1
+   },
+   "materials": {
+    "Metal": 1
+   },
+   "parents": {
+    "Floor": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 1
+    },
+    "isSliced": {
+     "False": 1
+    },
+    "isCooked": {
+     "False": 1
+    },
+    "isToggled": {
+     "False": 1
+    },
+    "isOpen": {
+     "False": 1
+    },
+    "isDirty": {
+     "False": 1
+    },
+    "isFilledWithLiquid": {
+     "False": 1
+    },
+    "isUsedUp": {
+     "False": 1
+    },
+    "temperature": {
+     "RoomTemp": 1
+    }
+   },
+   "mass": [
+    10.0,
+    10.0
+   ]
+  },
+  "SaltShaker": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30
+   },
+   "materials": {
+    "Metal": 30,
+    "Glass": 30
+   },
+   "parents": {
+    "CounterTop": 27,
+    "DiningTable": 2,
+    "SideTable": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.4000000059604645,
+    0.6000000238418579
+   ]
+  },
+  "Shelf": {
+   "scenes": 9,
+   "count": 27,
+   "flags": {
+    "receptacle": 27
+   },
+   "materials": {},
+   "parents": {
+    "Floor": 8
+   },
+   "states": {
+    "isBroken": {
+     "False": 27
+    },
+    "isSliced": {
+     "False": 27
+    },
+    "isCooked": {
+     "False": 27
+    },
+    "isToggled": {
+     "False": 27
+    },
+    "isOpen": {
+     "False": 27
+    },
+    "isDirty": {
+     "False": 27
+    },
+    "isFilledWithLiquid": {
+     "False": 27
+    },
+    "isUsedUp": {
+     "False": 27
+    },
+    "temperature": {
+     "RoomTemp": 27
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "ShelvingUnit": {
+   "scenes": 5,
+   "count": 5,
+   "flags": {
+    "moveable": 5
+   },
+   "materials": {
+    "Wood": 5
+   },
+   "parents": {
+    "Floor": 5
+   },
+   "states": {
+    "isBroken": {
+     "False": 5
+    },
+    "isSliced": {
+     "False": 5
+    },
+    "isCooked": {
+     "False": 5
+    },
+    "isToggled": {
+     "False": 5
+    },
+    "isOpen": {
+     "False": 5
+    },
+    "isDirty": {
+     "False": 5
+    },
+    "isFilledWithLiquid": {
+     "False": 5
+    },
+    "isUsedUp": {
+     "False": 5
+    },
+    "temperature": {
+     "RoomTemp": 5
+    }
+   },
+   "mass": [
+    22.0,
+    22.0
+   ]
+  },
+  "SideTable": {
+   "scenes": 3,
+   "count": 3,
+   "flags": {
+    "receptacle": 3,
+    "moveable": 3
+   },
+   "materials": {
+    "Wood": 3
+   },
+   "parents": {
+    "Floor": 2
+   },
+   "states": {
+    "isBroken": {
+     "False": 3
+    },
+    "isSliced": {
+     "False": 3
+    },
+    "isCooked": {
+     "False": 3
+    },
+    "isToggled": {
+     "False": 3
+    },
+    "isOpen": {
+     "False": 3
+    },
+    "isDirty": {
+     "False": 3
+    },
+    "isFilledWithLiquid": {
+     "False": 3
+    },
+    "isUsedUp": {
+     "False": 3
+    },
+    "temperature": {
+     "RoomTemp": 3
+    }
+   },
+   "mass": [
+    11.0,
+    11.0
+   ]
+  },
+  "Sink": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "receptacle": 8
+   },
+   "materials": {},
+   "parents": {
+    "CounterTop": 4
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "SinkBasin": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "receptacle": 30
+   },
+   "materials": {},
+   "parents": {
+    "Cup": 1,
+    "Mug": 2,
+    "Plate": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "SoapBottle": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30
+   },
+   "materials": {
+    "Glass": 20,
+    "Metal": 20,
+    "Plastic": 10
+   },
+   "parents": {
+    "CounterTop": 29,
+    "Cabinet": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.4000000059604645,
+    0.4000000059604645
+   ]
+  },
+  "Spatula": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30
+   },
+   "materials": {
+    "Metal": 30,
+    "Plastic": 30
+   },
+   "parents": {
+    "CounterTop": 27,
+    "Sink": 1,
+    "Pot": 1,
+    "StoveBurner": 1,
+    "Drawer": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.06499999761581421,
+    0.06499999761581421
+   ]
+  },
+  "Spoon": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30
+   },
+   "materials": {
+    "Metal": 30
+   },
+   "parents": {
+    "Drawer": 5,
+    "CounterTop": 17,
+    "DiningTable": 2,
+    "Sink": 5
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    0.03999999910593033,
+    0.03999999910593033
+   ]
+  },
+  "SprayBottle": {
+   "scenes": 2,
+   "count": 2,
+   "flags": {
+    "pickupable": 2
+   },
+   "materials": {
+    "Plastic": 2
+   },
+   "parents": {
+    "Cabinet": 2
+   },
+   "states": {
+    "isBroken": {
+     "False": 2
+    },
+    "isSliced": {
+     "False": 2
+    },
+    "isCooked": {
+     "False": 2
+    },
+    "isToggled": {
+     "False": 2
+    },
+    "isOpen": {
+     "False": 2
+    },
+    "isDirty": {
+     "False": 2
+    },
+    "isFilledWithLiquid": {
+     "False": 2
+    },
+    "isUsedUp": {
+     "False": 2
+    },
+    "temperature": {
+     "RoomTemp": 2
+    }
+   },
+   "mass": [
+    0.10999999940395355,
+    0.10999999940395355
+   ]
+  },
+  "Statue": {
+   "scenes": 4,
+   "count": 5,
+   "flags": {
+    "pickupable": 5,
+    "breakable": 5
+   },
+   "materials": {
+    "Stone": 3,
+    "Metal": 2
+   },
+   "parents": {
+    "Shelf": 4,
+    "Floor": 2,
+    "CounterTop": 1
+   },
+   "states": {
+    "isBroken": {
+     "False": 5
+    },
+    "isSliced": {
+     "False": 5
+    },
+    "isCooked": {
+     "False": 5
+    },
+    "isToggled": {
+     "False": 5
+    },
+    "isOpen": {
+     "False": 5
+    },
+    "isDirty": {
+     "False": 5
+    },
+    "isFilledWithLiquid": {
+     "False": 5
+    },
+    "isUsedUp": {
+     "False": 5
+    },
+    "temperature": {
+     "RoomTemp": 5
+    }
+   },
+   "mass": [
+    1.0,
+    1.0
+   ]
+  },
+  "Stool": {
+   "scenes": 14,
+   "count": 19,
+   "flags": {
+    "receptacle": 19,
+    "moveable": 19
+   },
+   "materials": {
+    "Wood": 17,
+    "Metal": 2
+   },
+   "parents": {
+    "Floor": 19
+   },
+   "states": {
+    "isBroken": {
+     "False": 19
+    },
+    "isSliced": {
+     "False": 19
+    },
+    "isCooked": {
+     "False": 19
+    },
+    "isToggled": {
+     "False": 19
+    },
+    "isOpen": {
+     "False": 19
+    },
+    "isDirty": {
+     "False": 19
+    },
+    "isFilledWithLiquid": {
+     "False": 19
+    },
+    "isUsedUp": {
+     "False": 19
+    },
+    "temperature": {
+     "RoomTemp": 19
+    }
+   },
+   "mass": [
+    3.180000066757202,
+    3.180000066757202
+   ]
+  },
+  "StoveBurner": {
+   "scenes": 30,
+   "count": 123,
+   "flags": {
+    "receptacle": 123,
+    "isHeatSource": 123
+   },
+   "materials": {},
+   "parents": {},
+   "states": {
+    "isBroken": {
+     "False": 123
+    },
+    "isSliced": {
+     "False": 123
+    },
+    "isCooked": {
+     "False": 123
+    },
+    "isToggled": {
+     "False": 123
+    },
+    "isOpen": {
+     "False": 123
+    },
+    "isDirty": {
+     "False": 123
+    },
+    "isFilledWithLiquid": {
+     "False": 123
+    },
+    "isUsedUp": {
+     "False": 123
+    },
+    "temperature": {
+     "RoomTemp": 123
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "StoveKnob": {
+   "scenes": 30,
+   "count": 123,
+   "flags": {
+    "toggleable": 123
+   },
+   "materials": {},
+   "parents": {},
+   "states": {
+    "isBroken": {
+     "False": 123
+    },
+    "isSliced": {
+     "False": 123
+    },
+    "isCooked": {
+     "False": 123
+    },
+    "isToggled": {
+     "False": 123
+    },
+    "isOpen": {
+     "False": 123
+    },
+    "isDirty": {
+     "False": 123
+    },
+    "isFilledWithLiquid": {
+     "False": 123
+    },
+    "isUsedUp": {
+     "False": 123
+    },
+    "temperature": {
+     "RoomTemp": 123
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "Toaster": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "receptacle": 30,
+    "moveable": 30,
+    "toggleable": 30,
+    "isHeatSource": 30
+   },
+   "materials": {
+    "Metal": 30
+   },
+   "parents": {
+    "CounterTop": 27,
+    "DiningTable": 3
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 30
+    }
+   },
+   "mass": [
+    5.0,
+    5.0
+   ]
+  },
+  "Tomato": {
+   "scenes": 30,
+   "count": 30,
+   "flags": {
+    "pickupable": 30,
+    "sliceable": 30
+   },
+   "materials": {
+    "Food": 30
+   },
+   "parents": {
+    "CounterTop": 13,
+    "Fridge": 6,
+    "DiningTable": 6,
+    "Plate": 1,
+    "Sink": 5
+   },
+   "states": {
+    "isBroken": {
+     "False": 30
+    },
+    "isSliced": {
+     "False": 30
+    },
+    "isCooked": {
+     "False": 30
+    },
+    "isToggled": {
+     "False": 30
+    },
+    "isOpen": {
+     "False": 30
+    },
+    "isDirty": {
+     "False": 30
+    },
+    "isFilledWithLiquid": {
+     "False": 30
+    },
+    "isUsedUp": {
+     "False": 30
+    },
+    "temperature": {
+     "RoomTemp": 24,
+     "Cold": 6
+    }
+   },
+   "mass": [
+    0.11999998986721039,
+    0.11999998986721039
+   ]
+  },
+  "Vase": {
+   "scenes": 6,
+   "count": 16,
+   "flags": {
+    "pickupable": 16,
+    "breakable": 16
+   },
+   "materials": {
+    "Ceramic": 9,
+    "Glass": 3,
+    "Metal": 4
+   },
+   "parents": {
+    "Shelf": 13,
+    "Floor": 2,
+    "CounterTop": 3
+   },
+   "states": {
+    "isBroken": {
+     "False": 16
+    },
+    "isSliced": {
+     "False": 16
+    },
+    "isCooked": {
+     "False": 16
+    },
+    "isToggled": {
+     "False": 16
+    },
+    "isOpen": {
+     "False": 16
+    },
+    "isDirty": {
+     "False": 16
+    },
+    "isFilledWithLiquid": {
+     "False": 16
+    },
+    "isUsedUp": {
+     "False": 16
+    },
+    "temperature": {
+     "RoomTemp": 16
+    }
+   },
+   "mass": [
+    1.0,
+    1.0
+   ]
+  },
+  "Window": {
+   "scenes": 26,
+   "count": 36,
+   "flags": {
+    "breakable": 36
+   },
+   "materials": {},
+   "parents": {
+    "CounterTop": 2
+   },
+   "states": {
+    "isBroken": {
+     "False": 36
+    },
+    "isSliced": {
+     "False": 36
+    },
+    "isCooked": {
+     "False": 36
+    },
+    "isToggled": {
+     "False": 36
+    },
+    "isOpen": {
+     "False": 36
+    },
+    "isDirty": {
+     "False": 36
+    },
+    "isFilledWithLiquid": {
+     "False": 36
+    },
+    "isUsedUp": {
+     "False": 36
+    },
+    "temperature": {
+     "RoomTemp": 36
+    }
+   },
+   "mass": [
+    0.0,
+    0.0
+   ]
+  },
+  "WineBottle": {
+   "scenes": 10,
+   "count": 10,
+   "flags": {
+    "pickupable": 10,
+    "breakable": 10,
+    "canFillWithLiquid": 10
+   },
+   "materials": {
+    "Glass": 10
+   },
+   "parents": {
+    "Cabinet": 1,
+    "CounterTop": 5,
+    "Fridge": 1,
+    "DiningTable": 3
+   },
+   "states": {
+    "isBroken": {
+     "False": 10
+    },
+    "isSliced": {
+     "False": 10
+    },
+    "isCooked": {
+     "False": 10
+    },
+    "isToggled": {
+     "False": 10
+    },
+    "isOpen": {
+     "False": 10
+    },
+    "isDirty": {
+     "False": 10
+    },
+    "isFilledWithLiquid": {
+     "True": 10
+    },
+    "isUsedUp": {
+     "False": 10
+    },
+    "temperature": {
+     "RoomTemp": 9,
+     "Cold": 1
+    }
+   },
+   "mass": [
+    1.2000000476837158,
+    1.2000000476837158
+   ]
+  }
+ }
+}

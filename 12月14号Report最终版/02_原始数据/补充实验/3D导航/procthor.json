@@ -1,0 +1,120 @@
+[
+ {
+  "scene": "procthor-train-0",
+  "reachable_points": 380,
+  "extent_m": [
+   7.5,
+   5.5
+  ],
+  "farthest_from_start_m": 5.7,
+  "objects": 46,
+  "object_types": 24,
+  "blocked_moves_of_40": 0,
+  "rooms": [
+   "Kitchen"
+  ],
+  "doors": 1,
+  "load_s": 5.3
+ },
+ {
+  "scene": "procthor-train-1",
+  "reachable_points": 2541,
+  "extent_m": [
+   15.2,
+   17.0
+  ],
+  "farthest_from_start_m": 18.1,
+  "objects": 302,
+  "object_types": 71,
+  "blocked_moves_of_40": 0,
+  "rooms": [
+   "Kitchen",
+   "LivingRoom",
+   "LivingRoom",
+   "LivingRoom",
+   "Bedroom",
+   "Bathroom",
+   "Bedroom",
+   "Bathroom",
+   "Bedroom",
+   "Bathroom"
+  ],
+  "doors": 8,
+  "load_s": 3.5
+ },
+ {
+  "scene": "procthor-train-2",
+  "reachable_points": 162,
+  "extent_m": [
+   2.8,
+   4.2
+  ],
+  "farthest_from_start_m": 2.8,
+  "objects": 27,
+  "object_types": 15,
+  "blocked_moves_of_40": 0,
+  "rooms": [
+   "Bedroom"
+  ],
+  "doors": 1,
+  "load_s": 0.8
+ },
+ {
+  "scene": "procthor-train-3",
+  "reachable_points": 1066,
+  "extent_m": [
+   14.0,
+   10.0
+  ],
+  "farthest_from_start_m": 11.8,
+  "objects": 168,
+  "object_types": 61,
+  "blocked_moves_of_40": 0,
+  "rooms": [
+   "Bedroom",
+   "Bathroom",
+   "Kitchen",
+   "LivingRoom"
+  ],
+  "doors": 3,
+  "load_s": 2.0
+ },
+ {
+  "scene": "procthor-train-4",
+  "reachable_points": 591,
+  "extent_m": [
+   9.8,
+   11.8
+  ],
+  "farthest_from_start_m": 13.9,
+  "objects": 153,
+  "object_types": 62,
+  "blocked_moves_of_40": 13,
+  "rooms": [
+   "Bedroom",
+   "Bathroom",
+   "Kitchen",
+   "LivingRoom"
+  ],
+  "doors": 4,
+  "load_s": 1.9
+ },
+ {
+  "scene": "procthor-train-5",
+  "reachable_points": 736,
+  "extent_m": [
+   9.8,
+   7.5
+  ],
+  "farthest_from_start_m": 7.0,
+  "objects": 98,
+  "object_types": 49,
+  "blocked_moves_of_40": 0,
+  "rooms": [
+   "Kitchen",
+   "LivingRoom"
+  ],
+  "doors": 1,
+  "load_s": 1.5
+ }
+]

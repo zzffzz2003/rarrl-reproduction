@@ -1,0 +1,8 @@
+﻿policy,seconds,median,LLM_seconds_est,seconds_per_success
+never,11.6,10.0,0,41.9
+always,16.3,15.0,5.4,34.6
+always_unbudgeted,54.6,54.0,31.3,98.2
+heuristic,18,17.0,4.9,40.5
+step_type,19.7,18.5,4.2,41.8
+feature,23.2,22.5,4.4,34.8
+ppo,18.9,16.0,2.5,26.2

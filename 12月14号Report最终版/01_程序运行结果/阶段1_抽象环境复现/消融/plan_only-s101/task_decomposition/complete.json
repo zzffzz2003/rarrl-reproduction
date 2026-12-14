@@ -1,0 +1,8 @@
+{
+  "task": "task_decomposition",
+  "seed": 101,
+  "training_steps": 1048576,
+  "training_episodes_completed": 108428,
+  "seconds_including_generation_and_evaluation": 134.1658327000041,
+  "api_calls": 0
+}

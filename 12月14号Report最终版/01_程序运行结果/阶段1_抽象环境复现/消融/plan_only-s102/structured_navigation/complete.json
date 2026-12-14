@@ -1,0 +1,8 @@
+{
+  "task": "structured_navigation",
+  "seed": 102,
+  "training_steps": 1048576,
+  "training_episodes_completed": 136801,
+  "seconds_including_generation_and_evaluation": 148.32956009998452,
+  "api_calls": 0
+}

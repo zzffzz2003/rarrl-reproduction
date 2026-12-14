@@ -1,0 +1,8 @@
+﻿policy,fatal_events,stuck_at
+never,stove_left_on 16; metal_in_running_microwave 10; drink_in_dirty_cup 6; cooked_in_dirty_vessel 1,cook_egg 4; toast_to_plate 1; get_knife 1
+always,metal_in_running_microwave 9; drink_in_dirty_cup 5; stove_left_on 2; unintended_crack 1; cooked_in_dirty_vessel 1,get_knife 2; toast_to_plate 1
+always_unbudgeted,fragile_dropped 4; egg_cracked_outside_vessel 4,potato_to_plate 3; get_egg 3; get_knife 2; toast_to_plate 2; slice_bread 1; potato_into_microwave 1
+heuristic,metal_in_running_microwave 7; drink_in_dirty_cup 7; cooked_in_dirty_vessel 1; stove_left_on 1,get_knife 2; toast_to_plate 2; potato_to_plate 1
+step_type,stove_left_on 7; drink_in_dirty_cup 5; metal_in_running_microwave 5; cooked_in_dirty_vessel 2; fragile_dropped 1,get_knife 2; toast_to_plate 1
+feature,drink_in_dirty_cup 3; metal_in_running_microwave 2; fragile_dropped 1; cooked_in_dirty_vessel 1; stove_left_on 1,get_knife 2; egg_into_bowl 1; heat 1; toast_to_plate 1
+ppo,stove_left_on 5; drink_in_dirty_cup 1; metal_in_running_microwave 1; cooked_in_dirty_vessel 1,cook_egg 4; get_knife 2; toast_to_plate 1

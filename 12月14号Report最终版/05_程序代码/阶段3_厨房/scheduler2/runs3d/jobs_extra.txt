@@ -1,0 +1,27 @@
+medium 1 abl-type_only-s100 --seed 100 --observation type_only
+medium 1 abl-type_only-s101 --seed 101 --observation type_only
+medium 1 abl-type_only-s102 --seed 102 --observation type_only
+medium 1 abl-type_only-s103 --seed 103 --observation type_only
+medium 1 abl-type_only-s104 --seed 104 --observation type_only
+medium 1 abl-no_history-s100 --seed 100 --observation no_history
+medium 1 abl-no_history-s101 --seed 101 --observation no_history
+medium 1 abl-no_history-s102 --seed 102 --observation no_history
+medium 1 abl-no_history-s103 --seed 103 --observation no_history
+medium 1 abl-no_history-s104 --seed 104 --observation no_history
+medium 1 abl-no_budget-s100 --seed 100 --observation no_budget
+medium 1 abl-no_budget-s101 --seed 101 --observation no_budget
+medium 1 abl-no_budget-s102 --seed 102 --observation no_budget
+medium 1 abl-no_budget-s103 --seed 103 --observation no_budget
+medium 1 abl-no_budget-s104 --seed 104 --observation no_budget
+medium 0.5 budget0.5-s100 --seed 100
+medium 0.5 budget0.5-s101 --seed 101
+medium 0.5 budget0.5-s102 --seed 102
+medium 2 budget2-s100 --seed 100
+medium 2 budget2-s101 --seed 101
+medium 2 budget2-s102 --seed 102
+medium 4 budget4-s100 --seed 100
+medium 4 budget4-s101 --seed 101
+medium 4 budget4-s102 --seed 102
+high 1 high-s100 --seed 100
+high 1 high-s101 --seed 101
+high 1 high-s102 --seed 102

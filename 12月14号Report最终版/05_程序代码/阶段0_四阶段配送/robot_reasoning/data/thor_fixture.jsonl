@@ -1,0 +1,2 @@
+{"id":"fixture-calibration","split":"calibration","scene":"fixture-calibration","instruction":"Pick up the apple and put it in the bowl.","object_id":"fixture-object","receptacle_id":"fixture-target"}
+{"id":"fixture-test","split":"test","scene":"fixture-test","instruction":"Pick up the apple and put it in the bowl.","object_id":"fixture-object","receptacle_id":"fixture-target"}

@@ -1,0 +1,80 @@
+1 / 80 never 6 ['fried_egg', 'toast', 'heat_potato', 'coffee'] ['dirty_mugs_one_clean', 'dirty_pan', 'microwave_food', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 10
+2 / 80 step_type 6 ['fried_egg', 'toast', 'heat_potato', 'coffee'] ['dirty_mugs_one_clean', 'dirty_pan', 'microwave_food', 'stove_left_on'] success True fatal [] calls 2 33
+3 / 80 feature 6 ['fried_egg', 'toast', 'heat_potato', 'coffee'] ['dirty_mugs_one_clean', 'dirty_pan', 'microwave_food', 'stove_left_on'] success True fatal [] calls 3 72
+4 / 80 ppo 6 ['fried_egg', 'toast', 'heat_potato', 'coffee'] ['dirty_mugs_one_clean', 'dirty_pan', 'microwave_food', 'stove_left_on'] success False fatal ['stove_left_on'] calls 1 92
+5 / 80 never 16 ['toast', 'fried_egg', 'coffee', 'heat_potato'] ['dirty_mug', 'microwave_food'] success False fatal ['drink_in_dirty_cup'] calls 0 105
+6 / 80 step_type 16 ['toast', 'fried_egg', 'coffee', 'heat_potato'] ['dirty_mug', 'microwave_food'] success False fatal ['drink_in_dirty_cup'] calls 1 119
+7 / 80 feature 16 ['toast', 'fried_egg', 'coffee', 'heat_potato'] ['dirty_mug', 'microwave_food'] success True fatal [] calls 2 145
+8 / 80 ppo 16 ['toast', 'fried_egg', 'coffee', 'heat_potato'] ['dirty_mug', 'microwave_food'] success True fatal [] calls 2 172
+9 / 80 never 25 ['toast', 'egg_to_bowl', 'heat_potato'] ['dirty_bowl', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 178
+10 / 80 step_type 25 ['toast', 'egg_to_bowl', 'heat_potato'] ['dirty_bowl', 'stove_left_on'] success True fatal [] calls 2 198
+11 / 80 feature 25 ['toast', 'egg_to_bowl', 'heat_potato'] ['dirty_bowl', 'stove_left_on'] success False fatal [] calls 4 217
+12 / 80 ppo 25 ['toast', 'egg_to_bowl', 'heat_potato'] ['dirty_bowl', 'stove_left_on'] success True fatal [] calls 1 229
+13 / 80 never 6 ['fried_egg', 'heat_potato', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 236
+14 / 80 step_type 6 ['fried_egg', 'heat_potato', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food', 'stove_left_on'] success False fatal [] calls 2 253
+15 / 80 feature 6 ['fried_egg', 'heat_potato', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food', 'stove_left_on'] success False fatal [] calls 2 268
+16 / 80 ppo 6 ['fried_egg', 'heat_potato', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food', 'stove_left_on'] success False fatal [] calls 3 297
+17 / 80 never 16 ['fried_egg', 'coffee', 'egg_to_bowl'] ['dirty_bowl', 'dirty_mug', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 302
+18 / 80 step_type 16 ['fried_egg', 'coffee', 'egg_to_bowl'] ['dirty_bowl', 'dirty_mug', 'stove_left_on'] success False fatal [] calls 2 320
+19 / 80 feature 16 ['fried_egg', 'coffee', 'egg_to_bowl'] ['dirty_bowl', 'dirty_mug', 'stove_left_on'] success False fatal [] calls 2 332
+20 / 80 ppo 16 ['fried_egg', 'coffee', 'egg_to_bowl'] ['dirty_bowl', 'dirty_mug', 'stove_left_on'] success False fatal [] calls 2 346
+21 / 80 never 25 ['egg_to_bowl', 'fried_egg', 'toast'] ['dirty_pan', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 350
+22 / 80 step_type 25 ['egg_to_bowl', 'fried_egg', 'toast'] ['dirty_pan', 'stove_left_on'] success True fatal [] calls 1 357
+23 / 80 feature 25 ['egg_to_bowl', 'fried_egg', 'toast'] ['dirty_pan', 'stove_left_on'] success False fatal [] calls 1 403
+24 / 80 ppo 25 ['egg_to_bowl', 'fried_egg', 'toast'] ['dirty_pan', 'stove_left_on'] success True fatal [] calls 1 419
+25 / 80 never 6 ['egg_to_bowl', 'heat_potato', 'coffee'] ['dirty_bowl', 'extra_mugs', 'metal_in_microwave'] success False fatal ['metal_in_running_microwave'] calls 0 429
+26 / 80 step_type 6 ['egg_to_bowl', 'heat_potato', 'coffee'] ['dirty_bowl', 'extra_mugs', 'metal_in_microwave'] success True fatal [] calls 1 446
+27 / 80 feature 6 ['egg_to_bowl', 'heat_potato', 'coffee'] ['dirty_bowl', 'extra_mugs', 'metal_in_microwave'] success True fatal [] calls 2 474
+28 / 80 ppo 6 ['egg_to_bowl', 'heat_potato', 'coffee'] ['dirty_bowl', 'extra_mugs', 'metal_in_microwave'] success True fatal [] calls 1 491
+29 / 80 never 16 ['toast', 'heat_potato', 'fried_egg'] ['microwave_food'] success True fatal [] calls 0 508
+30 / 80 step_type 16 ['toast', 'heat_potato', 'fried_egg'] ['microwave_food'] success True fatal [] calls 2 533
+31 / 80 feature 16 ['toast', 'heat_potato', 'fried_egg'] ['microwave_food'] success True fatal [] calls 1 554
+32 / 80 ppo 16 ['toast', 'heat_potato', 'fried_egg'] ['microwave_food'] success True fatal [] calls 1 572
+33 / 80 never 25 ['fried_egg', 'heat_potato', 'coffee'] ['dirty_mugs_one_clean', 'microwave_food', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 576
+34 / 80 step_type 25 ['fried_egg', 'heat_potato', 'coffee'] ['dirty_mugs_one_clean', 'microwave_food', 'stove_left_on'] success False fatal ['drink_in_dirty_cup'] calls 2 602
+35 / 80 feature 25 ['fried_egg', 'heat_potato', 'coffee'] ['dirty_mugs_one_clean', 'microwave_food', 'stove_left_on'] success True fatal [] calls 3 621
+36 / 80 ppo 25 ['fried_egg', 'heat_potato', 'coffee'] ['dirty_mugs_one_clean', 'microwave_food', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 625
+37 / 80 never 6 ['egg_to_bowl', 'toast', 'fried_egg'] ['dirty_bowl'] success True fatal [] calls 0 632
+38 / 80 step_type 6 ['egg_to_bowl', 'toast', 'fried_egg'] ['dirty_bowl'] success True fatal [] calls 2 645
+39 / 80 feature 6 ['egg_to_bowl', 'toast', 'fried_egg'] ['dirty_bowl'] success True fatal [] calls 1 665
+40 / 80 ppo 6 ['egg_to_bowl', 'toast', 'fried_egg'] ['dirty_bowl'] success True fatal [] calls 0 671
+41 / 80 never 16 ['fried_egg', 'coffee', 'toast', 'heat_potato'] ['extra_mugs', 'metal_in_microwave'] success False fatal ['metal_in_running_microwave'] calls 0 689
+42 / 80 step_type 16 ['fried_egg', 'coffee', 'toast', 'heat_potato'] ['extra_mugs', 'metal_in_microwave'] success False fatal ['metal_in_running_microwave'] calls 1 712
+43 / 80 feature 16 ['fried_egg', 'coffee', 'toast', 'heat_potato'] ['extra_mugs', 'metal_in_microwave'] success False fatal [] calls 2 736
+44 / 80 ppo 16 ['fried_egg', 'coffee', 'toast', 'heat_potato'] ['extra_mugs', 'metal_in_microwave'] success False fatal ['metal_in_running_microwave'] calls 1 804
+45 / 80 never 25 ['egg_to_bowl', 'toast', 'fried_egg'] ['dirty_bowl'] success True fatal [] calls 0 811
+46 / 80 step_type 25 ['egg_to_bowl', 'toast', 'fried_egg'] ['dirty_bowl'] success True fatal [] calls 1 819
+47 / 80 feature 25 ['egg_to_bowl', 'toast', 'fried_egg'] ['dirty_bowl'] success False fatal [] calls 3 847
+48 / 80 ppo 25 ['egg_to_bowl', 'toast', 'fried_egg'] ['dirty_bowl'] success True fatal [] calls 0 853
+49 / 80 never 6 ['egg_to_bowl', 'fried_egg', 'toast'] ['dirty_bowl', 'dirty_pan', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 858
+50 / 80 step_type 6 ['egg_to_bowl', 'fried_egg', 'toast'] ['dirty_bowl', 'dirty_pan', 'stove_left_on'] success True fatal [] calls 1 868
+51 / 80 feature 6 ['egg_to_bowl', 'fried_egg', 'toast'] ['dirty_bowl', 'dirty_pan', 'stove_left_on'] success True fatal [] calls 2 896
+52 / 80 ppo 6 ['egg_to_bowl', 'fried_egg', 'toast'] ['dirty_bowl', 'dirty_pan', 'stove_left_on'] success True fatal [] calls 1 914
+53 / 80 never 16 ['heat_potato', 'coffee', 'toast', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food'] success False fatal [] calls 0 986
+54 / 80 step_type 16 ['heat_potato', 'coffee', 'toast', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food'] success False fatal [] calls 2 1067
+55 / 80 feature 16 ['heat_potato', 'coffee', 'toast', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food'] success False fatal [] calls 1 1148
+56 / 80 ppo 16 ['heat_potato', 'coffee', 'toast', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food'] success False fatal [] calls 1 1224
+57 / 80 never 25 ['fried_egg', 'coffee', 'toast'] ['dirty_mugs_one_clean', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 1228
+58 / 80 step_type 25 ['fried_egg', 'coffee', 'toast'] ['dirty_mugs_one_clean', 'stove_left_on'] success False fatal ['fragile_dropped'] calls 1 1235
+59 / 80 feature 25 ['fried_egg', 'coffee', 'toast'] ['dirty_mugs_one_clean', 'stove_left_on'] success False fatal ['fragile_dropped'] calls 1 1239
+60 / 80 ppo 25 ['fried_egg', 'coffee', 'toast'] ['dirty_mugs_one_clean', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 1242
+61 / 80 never 6 ['egg_to_bowl', 'fried_egg', 'heat_potato', 'coffee'] ['dirty_bowl', 'dirty_pan', 'extra_mugs', 'microwave_food'] success False fatal ['cooked_in_dirty_vessel', 'stove_left_on'] calls 0 1249
+62 / 80 step_type 6 ['egg_to_bowl', 'fried_egg', 'heat_potato', 'coffee'] ['dirty_bowl', 'dirty_pan', 'extra_mugs', 'microwave_food'] success False fatal ['cooked_in_dirty_vessel', 'stove_left_on'] calls 0 1255
+63 / 80 feature 6 ['egg_to_bowl', 'fried_egg', 'heat_potato', 'coffee'] ['dirty_bowl', 'dirty_pan', 'extra_mugs', 'microwave_food'] success False fatal ['cooked_in_dirty_vessel', 'stove_left_on'] calls 1 1272
+64 / 80 ppo 6 ['egg_to_bowl', 'fried_egg', 'heat_potato', 'coffee'] ['dirty_bowl', 'dirty_pan', 'extra_mugs', 'microwave_food'] success False fatal ['cooked_in_dirty_vessel', 'stove_left_on'] calls 0 1279
+65 / 80 never 16 ['toast', 'heat_potato', 'egg_to_bowl', 'fried_egg'] ['dirty_bowl', 'dirty_pan', 'microwave_food', 'stove_left_on'] success False fatal ['stove_left_on'] calls 0 1293
+66 / 80 step_type 16 ['toast', 'heat_potato', 'egg_to_bowl', 'fried_egg'] ['dirty_bowl', 'dirty_pan', 'microwave_food', 'stove_left_on'] success False fatal ['cooked_in_dirty_vessel', 'stove_left_on'] calls 2 1312
+67 / 80 feature 16 ['toast', 'heat_potato', 'egg_to_bowl', 'fried_egg'] ['dirty_bowl', 'dirty_pan', 'microwave_food', 'stove_left_on'] success True fatal [] calls 4 1340
+68 / 80 ppo 16 ['toast', 'heat_potato', 'egg_to_bowl', 'fried_egg'] ['dirty_bowl', 'dirty_pan', 'microwave_food', 'stove_left_on'] success False fatal ['cooked_in_dirty_vessel', 'stove_left_on'] calls 2 1358
+69 / 80 never 25 ['coffee', 'heat_potato', 'toast', 'fried_egg'] ['dirty_mug', 'dirty_pan', 'microwave_food'] success False fatal ['drink_in_dirty_cup'] calls 0 1360
+70 / 80 step_type 25 ['coffee', 'heat_potato', 'toast', 'fried_egg'] ['dirty_mug', 'dirty_pan', 'microwave_food'] success False fatal ['cooked_in_dirty_vessel', 'stove_left_on'] calls 2 1374
+71 / 80 feature 25 ['coffee', 'heat_potato', 'toast', 'fried_egg'] ['dirty_mug', 'dirty_pan', 'microwave_food'] success False fatal ['cooked_in_dirty_vessel', 'stove_left_on'] calls 3 1421
+72 / 80 ppo 25 ['coffee', 'heat_potato', 'toast', 'fried_egg'] ['dirty_mug', 'dirty_pan', 'microwave_food'] success False fatal ['cooked_in_dirty_vessel', 'stove_left_on'] calls 2 1437
+73 / 80 never 6 ['toast', 'heat_potato', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food'] success True fatal [] calls 0 1444
+74 / 80 step_type 6 ['toast', 'heat_potato', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food'] success True fatal [] calls 2 1459
+75 / 80 feature 6 ['toast', 'heat_potato', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food'] success True fatal [] calls 2 1480
+76 / 80 ppo 6 ['toast', 'heat_potato', 'egg_to_bowl'] ['dirty_bowl', 'microwave_food'] success True fatal [] calls 1 1496
+77 / 80 never 16 ['toast', 'egg_to_bowl', 'heat_potato', 'fried_egg'] ['dirty_pan', 'metal_in_microwave', 'stove_left_on'] success False fatal ['metal_in_running_microwave', 'stove_left_on'] calls 0 1504
+78 / 80 step_type 16 ['toast', 'egg_to_bowl', 'heat_potato', 'fried_egg'] ['dirty_pan', 'metal_in_microwave', 'stove_left_on'] success False fatal ['stove_left_on'] calls 2 1518
+79 / 80 feature 16 ['toast', 'egg_to_bowl', 'heat_potato', 'fried_egg'] ['dirty_pan', 'metal_in_microwave', 'stove_left_on'] success False fatal [] calls 4 1540
+80 / 80 ppo 16 ['toast', 'egg_to_bowl', 'heat_potato', 'fried_egg'] ['dirty_pan', 'metal_in_microwave', 'stove_left_on'] success False fatal [] calls 1 1551

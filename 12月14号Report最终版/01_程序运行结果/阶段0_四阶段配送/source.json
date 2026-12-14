@@ -1,0 +1,49 @@
+{
+  "runs": "runs\\a-main",
+  "config": {
+    "stage": "a",
+    "lanes": 8,
+    "steps": 131072,
+    "checkpoints": [
+      0,
+      4096,
+      8192,
+      16384,
+      32768,
+      65536,
+      98304,
+      131072
+    ],
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "validation_samples": 50000,
+    "oracle_samples": 50000,
+    "ppo": {
+      "width": 32,
+      "horizon": 128,
+      "gamma": 1.0,
+      "gae": 0.95,
+      "clip": 0.2,
+      "epochs": 4,
+      "minibatch": 128,
+      "value_coef": 0.5,
+      "entropy_coef": 0.01,
+      "lr": 0.0003
+    },
+    "q": {
+      "q_k": 10,
+      "epsilon_steps": 65536
+    },
+    "mode": "train-grid",
+    "selected": {
+      "ppo": 0.001,
+      "q": 10
+    }
+  },
+  "baselines": "runs\\a-oracle\\baselines.csv"
+}

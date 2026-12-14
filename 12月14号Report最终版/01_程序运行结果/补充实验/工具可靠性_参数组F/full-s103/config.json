@@ -1,0 +1,141 @@
+{
+  "seed": 103,
+  "steps": 1048576,
+  "lanes": 8,
+  "ppo": {
+    "width": 64,
+    "horizon": 64,
+    "lr": 0.0003,
+    "gamma": 0.99,
+    "gae": 0.95,
+    "clip": 0.2,
+    "epochs": 4,
+    "minibatch": 128,
+    "value_coef": 0.5,
+    "entropy_coef": 0.003
+  },
+  "observation": "full",
+  "test_replays": 20,
+  "profile": "F",
+  "scenario_counts": {
+    "train": 1000,
+    "validation": 200,
+    "test": 200
+  },
+  "api_calls": 0,
+  "simulator": {
+    "TOOL_RISK": {
+      "knife": [
+        0.2,
+        [
+          0.01,
+          0.48
+        ],
+        [
+          0.03,
+          0.2
+        ],
+        0.5
+      ],
+      "toaster": [
+        0.45,
+        [
+          0.01,
+          0.66
+        ],
+        [
+          0.1,
+          0.5
+        ],
+        0.5
+      ],
+      "stove": [
+        0.3,
+        [
+          0.01,
+          0.6
+        ],
+        [
+          0.05,
+          0.4
+        ],
+        0.5
+      ],
+      "microwave": [
+        0.4,
+        [
+          0.01,
+          0.6
+        ],
+        [
+          0.05,
+          0.45
+        ],
+        0.4
+      ],
+      "coffee": [
+        0.5,
+        [
+          0.01,
+          0.66
+        ],
+        [
+          0.1,
+          0.55
+        ],
+        0.3
+      ],
+      "sink": [
+        0.1,
+        [
+          0.01,
+          0.3
+        ],
+        [
+          0.0,
+          0.1
+        ],
+        0.2
+      ]
+    },
+    "STEP_RISK": {
+      "fetch": 0.03,
+      "acquire": 0.02,
+      "plate": 0.03
+    },
+    "CUE_MEAN": [
+      0.35,
+      0.65
+    ],
+    "CUE_NOISE": 0.18,
+    "EFFECTIVENESS": [
+      0.0,
+      0.5,
+      0.85
+    ],
+    "COST_RANGES": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        11,
+        20
+      ]
+    ],
+    "BUDGET_RANGE": [
+      40,
+      90
+    ],
+    "DISH_COUNT": [
+      3,
+      4
+    ],
+    "SPARE_PROB": 0.3,
+    "HORIZON": 60
+  }
+}

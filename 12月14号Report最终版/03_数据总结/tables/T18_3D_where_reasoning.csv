@@ -1,0 +1,8 @@
+﻿policy,real_%,decoy_%,normal_%,n_real,n_decoy,n_normal
+never,0.0,0.0,0.0,44,52,227
+always,28.3,15.0,17.6,53,60,267
+always_unbudgeted,100.0,100.0,100.0,53,54,282
+heuristic,22.0,37.9,10.6,59,58,274
+step_type,25.0,27.4,8.7,52,62,276
+feature,36.1,53.7,3.1,61,67,291
+ppo,36.5,25.0,0.3,52,60,294

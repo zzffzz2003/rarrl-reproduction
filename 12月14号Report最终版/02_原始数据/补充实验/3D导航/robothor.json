@@ -1,0 +1,54 @@
+[
+ {
+  "scene": "FloorPlan_Train1_1",
+  "reachable_points": 227,
+  "extent_m": [
+   8.2,
+   3.2
+  ],
+  "farthest_from_start_m": 6.7,
+  "objects": 44,
+  "object_types": 33,
+  "blocked_moves_of_40": 12,
+  "load_s": 0.3
+ },
+ {
+  "scene": "FloorPlan_Train5_3",
+  "reachable_points": 314,
+  "extent_m": [
+   8.2,
+   3.2
+  ],
+  "farthest_from_start_m": 7.2,
+  "objects": 49,
+  "object_types": 32,
+  "blocked_moves_of_40": 6,
+  "load_s": 0.2
+ },
+ {
+  "scene": "FloorPlan_Train12_2",
+  "reachable_points": 292,
+  "extent_m": [
+   8.2,
+   3.2
+  ],
+  "farthest_from_start_m": 5.8,
+  "objects": 48,
+  "object_types": 32,
+  "blocked_moves_of_40": 3,
+  "load_s": 0.2
+ },
+ {
+  "scene": "FloorPlan_Val1_1",
+  "reachable_points": 176,
+  "extent_m": [
+   8.2,
+   3.2
+  ],
+  "farthest_from_start_m": 7.0,
+  "objects": 57,
+  "object_types": 36,
+  "blocked_moves_of_40": 13,
+  "load_s": 0.2
+ }
+]

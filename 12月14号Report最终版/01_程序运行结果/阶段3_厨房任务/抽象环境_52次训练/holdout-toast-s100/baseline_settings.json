@@ -1,0 +1,16 @@
+{
+  "step_type": [
+    "use"
+  ],
+  "feature": [
+    0.4,
+    1,
+    0,
+    true,
+    false
+  ],
+  "oracle": [
+    null,
+    0.1
+  ]
+}

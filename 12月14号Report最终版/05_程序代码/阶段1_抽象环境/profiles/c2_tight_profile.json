@@ -1,0 +1,175 @@
+{
+  "note": "C2 tight-budget profile (11-12): the C2 profile plus per-phase call costs measured in the 3D C2 run (2,286 Luna calls; 1 unit = 36.1 tokens; ranges cover about P5 to P95-max of each phase and level) and a tight budget of 25-50 units per episode (about 900-1800 tokens, enough for 2-3 calls). Reserve = upper end of each range.",
+  "LEG_RANGES": {
+    "task_decomposition": [
+      1,
+      1
+    ],
+    "structured_navigation": [
+      1,
+      1
+    ]
+  },
+  "SLOT_RANGE": [
+    1,
+    2
+  ],
+  "NAV_RISK": {
+    "clear": [
+      0.01,
+      0.0
+    ],
+    "hard": [
+      0.01,
+      0.0
+    ]
+  },
+  "TASK_RISK": {
+    "inspect": [
+      0.306,
+      1.0
+    ],
+    "pick": [
+      0.16,
+      1.0
+    ],
+    "deliver": [
+      0.333,
+      1.0
+    ]
+  },
+  "LOCAL_UNCERTAINTY": {
+    "navigate": [
+      0.2,
+      0.2
+    ],
+    "inspect": [
+      1.0,
+      1.0
+    ],
+    "pick": 1.0,
+    "deliver": 1.0
+  },
+  "EFFECTIVENESS": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "PHASE_EFFECTIVENESS": {
+    "inspect": [
+      0.0,
+      0.321,
+      0.321
+    ],
+    "deliver": [
+      0.0,
+      0.706,
+      0.824
+    ],
+    "pick": [
+      0.0,
+      -0.809,
+      0.294
+    ],
+    "navigate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "carry": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "COST_RANGES": [
+    [
+      0,
+      0
+    ],
+    [
+      5,
+      14
+    ],
+    [
+      5,
+      15
+    ]
+  ],
+  "PHASE_COST_RANGES": {
+    "navigate": [
+      [
+        0,
+        0
+      ],
+      [
+        8,
+        17
+      ],
+      [
+        8,
+        18
+      ]
+    ],
+    "inspect": [
+      [
+        0,
+        0
+      ],
+      [
+        8,
+        17
+      ],
+      [
+        8,
+        18
+      ]
+    ],
+    "pick": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        10
+      ]
+    ],
+    "carry": [
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        30
+      ],
+      [
+        10,
+        30
+      ]
+    ],
+    "deliver": [
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        30
+      ],
+      [
+        10,
+        30
+      ]
+    ]
+  },
+  "BUDGET_RANGE": [
+    25,
+    50
+  ]
+}

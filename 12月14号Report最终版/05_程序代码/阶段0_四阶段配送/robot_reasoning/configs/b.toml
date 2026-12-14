@@ -1,0 +1,17 @@
+stage = "b"
+lanes = 8
+steps = 262144
+checkpoints = [0, 32768, 65536, 131072, 262144]
+seeds = [100, 101, 102, 103, 104]
+
+[ppo]
+width = 64
+horizon = 128
+gamma = 0.99
+gae = 0.95
+clip = 0.2
+epochs = 4
+minibatch = 128
+value_coef = 0.5
+entropy_coef = 0.01
+lr = 0.0003

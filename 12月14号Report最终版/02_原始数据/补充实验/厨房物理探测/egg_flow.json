@@ -1,0 +1,3744 @@
+[
+ {
+  "scene": 1,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524350762367249,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.943,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "DishSponge"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 1,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524350762367249,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.937,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "DishSponge"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 1,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524350762367249,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 1.144,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "DishSponge"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 1,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524350762367249,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.037,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [
+   "DishSponge"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 2,
+  "mode": "table_stationary",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "forced",
+  "pick_error": "InvalidOperationException: Picking up object would cause it to collide and clip into somet",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 17,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.962,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 2,
+  "mode": "table_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "forced",
+  "pick_error": "InvalidOperationException: Picking up object would cause it to collide and clip into somet",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 17,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.957,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 2,
+  "mode": "bowl_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "forced",
+  "pick_error": "InvalidOperationException: Picking up object would cause it to collide and clip into somet",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 17,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 2,
+  "mode": "drop_over_table",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "forced",
+  "pick_error": "InvalidOperationException: Picking up object would cause it to collide and clip into somet",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 17,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.04,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 3,
+  "mode": "table_stationary",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 20,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 1.1746416091918945,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 1.362,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 3,
+  "mode": "table_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 20,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 1.1746416091918945,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 1.355,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 3,
+  "mode": "bowl_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 20,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 1.8496415615081787,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 1.361,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 3,
+  "mode": "drop_over_table",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 20,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 1.1746416091918945,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.253,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 4,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 9,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524356722831726,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 1.075,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 4,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 9,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524356722831726,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 1.071,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 4,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 9,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 1.4159995317459106,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "DiningTable"
+  ],
+  "egg_y": 1.079,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 4,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 9,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524356722831726,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.033,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 5,
+  "mode": "table_stationary",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "forced",
+  "pick_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 12,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.944,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Cup",
+   "Ladle",
+   "Lettuce"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 5,
+  "mode": "table_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "forced",
+  "pick_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 12,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.938,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Cup",
+   "Ladle",
+   "Lettuce"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 5,
+  "mode": "bowl_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "forced",
+  "pick_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 12,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 1.166,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Cup",
+   "Ladle",
+   "Lettuce"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 5,
+  "mode": "drop_over_table",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "forced",
+  "pick_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 12,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.027,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [
+   "Cup",
+   "Ladle",
+   "Lettuce"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 6,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 7,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.941,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 6,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 7,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.935,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 6,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 7,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.944,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 6,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 7,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.035,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 7,
+  "mode": "table_stationary",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.865,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 7,
+  "mode": "table_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.865,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 7,
+  "mode": "bowl_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.939,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 7,
+  "mode": "drop_over_table",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.024,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 8,
+  "mode": "table_stationary",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 0,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524350762367249,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.937,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Apple",
+   "Bottle",
+   "ButterKnife",
+   "Cup",
+   "DishSponge",
+   "Fork",
+   "Kettle",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "Mug",
+   "Pen",
+   "Plate",
+   "Potato",
+   "SoapBottle",
+   "Spoon",
+   "SprayBottle",
+   "Tomato"
+  ],
+  "newly_broken": [
+   "Mug"
+  ],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 8,
+  "mode": "table_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 0,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524350762367249,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": -5.273,
+  "fell_through_world": true,
+  "egg_on_floor": false,
+  "knocked": [
+   "Apple",
+   "Bottle",
+   "ButterKnife",
+   "Cup",
+   "DishSponge",
+   "Fork",
+   "Kettle",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "Mug",
+   "Pen",
+   "Plate",
+   "Potato",
+   "SoapBottle",
+   "Spoon",
+   "SprayBottle",
+   "Tomato"
+  ],
+  "newly_broken": [
+   "Mug"
+  ],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 8,
+  "mode": "bowl_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 0,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524350762367249,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.887,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Apple",
+   "Bottle",
+   "ButterKnife",
+   "Cup",
+   "DishSponge",
+   "Fork",
+   "Kettle",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "Mug",
+   "Pen",
+   "Plate",
+   "Potato",
+   "SoapBottle",
+   "Spoon",
+   "SprayBottle",
+   "Tomato"
+  ],
+  "newly_broken": [
+   "Mug"
+  ],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 8,
+  "mode": "drop_over_table",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 0,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524350762367249,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": -222.651,
+  "fell_through_world": true,
+  "egg_on_floor": false,
+  "knocked": [
+   "Apple",
+   "Bottle",
+   "ButterKnife",
+   "Cup",
+   "DishSponge",
+   "Fork",
+   "Kettle",
+   "Knife",
+   "Ladle",
+   "Lettuce",
+   "Mug",
+   "Pen",
+   "Plate",
+   "Potato",
+   "SoapBottle",
+   "Spoon",
+   "SprayBottle",
+   "Tomato"
+  ],
+  "newly_broken": [
+   "Mug"
+  ],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 9,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 4,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.834,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Cup",
+   "Mug",
+   "Plate"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 9,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 4,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.829,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Cup",
+   "Mug",
+   "Plate"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 9,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 4,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.951,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Cup",
+   "Mug",
+   "Plate"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 9,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 4,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.042,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [
+   "Cup",
+   "Kettle",
+   "Mug",
+   "Plate"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 10,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 3,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 10,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 3,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 10,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 3,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 10,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 3,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.041,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 11,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.982,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 11,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.979,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 11,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "DiningTable"
+  ],
+  "egg_y": 0.988,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 11,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.037,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 12,
+  "mode": "table_stationary",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 1.0314359664916992,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.969,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 12,
+  "mode": "table_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 1.0314359664916992,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.965,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 12,
+  "mode": "bowl_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 1.0314359664916992,
+  "place_ok": false,
+  "place_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 1.031,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 12,
+  "mode": "drop_over_table",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 1.0314359664916992,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.024,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 13,
+  "mode": "table_stationary",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 17,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9509379267692566,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.958,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 13,
+  "mode": "table_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 17,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9509379267692566,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 13,
+  "mode": "bowl_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 17,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9509379267692566,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.959,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 13,
+  "mode": "drop_over_table",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 17,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9509379267692566,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.03,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 14,
+  "mode": "table_stationary",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 10,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.943,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 14,
+  "mode": "table_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 10,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.938,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 14,
+  "mode": "bowl_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 10,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.947,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 14,
+  "mode": "drop_over_table",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 10,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.025,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 15,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9663892984390259,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.966,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 15,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9663892984390259,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.966,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 15,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9663892984390259,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.949,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 15,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9663892984390259,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.053,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 16,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9551626443862915,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.955,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 16,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9551626443862915,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.955,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 16,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9551626443862915,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "DiningTable"
+  ],
+  "egg_y": 0.886,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 16,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9551626443862915,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.05,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 17,
+  "mode": "table_stationary",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "forced",
+  "pick_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9604356288909912,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.8,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Mug"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 17,
+  "mode": "table_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9604356288909912,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.795,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Mug"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 17,
+  "mode": "bowl_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9604356288909912,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.945,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Mug"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 17,
+  "mode": "drop_over_table",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9604356288909912,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.032,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [
+   "Mug"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 18,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524356722831726,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.883,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 18,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524356722831726,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.878,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 18,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524356722831726,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "DiningTable"
+  ],
+  "egg_y": 0.887,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 18,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524356722831726,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.054,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 19,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9537979364395142,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.884,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 19,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9537979364395142,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.878,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 19,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9537979364395142,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 19,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9537979364395142,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.041,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 20,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 8,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.977,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "DishSponge",
+   "Mug"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 20,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 8,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.972,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "DishSponge",
+   "Mug"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 20,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 8,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.963,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "DishSponge",
+   "Mug"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 20,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 8,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": true,
+  "egg_on": [],
+  "egg_y": 0.061,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "DishSponge",
+   "Mug"
+  ],
+  "newly_broken": [
+   "Egg"
+  ],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 21,
+  "mode": "table_stationary",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.92113196849823,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.921,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 21,
+  "mode": "table_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.92113196849823,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.921,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 21,
+  "mode": "bowl_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.92113196849823,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "DiningTable"
+  ],
+  "egg_y": 0.887,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 21,
+  "mode": "drop_over_table",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 1,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.92113196849823,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": -0.005,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 22,
+  "mode": "table_stationary",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 1.143,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Cup",
+   "DishSponge",
+   "Plate"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 22,
+  "mode": "table_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 1.137,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Cup",
+   "DishSponge",
+   "Plate"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 22,
+  "mode": "bowl_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.944,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [
+   "Cup",
+   "DishSponge",
+   "Plate"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 22,
+  "mode": "drop_over_table",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 5,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524351358413696,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.024,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [
+   "Cup",
+   "DishSponge",
+   "Plate"
+  ],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 23,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 15,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524353742599487,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 23,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 15,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524353742599487,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 23,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 15,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524353742599487,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "DiningTable"
+  ],
+  "egg_y": 0.96,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 23,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 15,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9524353742599487,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.035,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 24,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 24,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 24,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.859,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 24,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.04,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 25,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 16,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.846,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 25,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 16,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.84,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 25,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 16,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": false,
+  "place_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 25,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 16,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.9524351954460144,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.605,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 26,
+  "mode": "table_stationary",
+  "start": [
+   "Floor",
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 4,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9530271291732788,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.953,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 26,
+  "mode": "table_physics",
+  "start": [
+   "Floor",
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 4,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9530271291732788,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.953,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 26,
+  "mode": "bowl_physics",
+  "start": [
+   "Floor",
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 4,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9530271291732788,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "DiningTable"
+  ],
+  "egg_y": 0.762,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 26,
+  "mode": "drop_over_table",
+  "start": [
+   "Floor",
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 4,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9530271291732788,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.022,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 27,
+  "mode": "table_stationary",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 5,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.952436089515686,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.809,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 27,
+  "mode": "table_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 5,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.952436089515686,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "DiningTable"
+  ],
+  "egg_y": 0.804,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 27,
+  "mode": "bowl_physics",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 5,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.952436089515686,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 27,
+  "mode": "drop_over_table",
+  "start": [
+   "Sink"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 5,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.952436089515686,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.03,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 28,
+  "mode": "table_stationary",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524341821670532,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 28,
+  "mode": "table_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524341821670532,
+  "place_ok": false,
+  "place_error": "No valid positions to place object found",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.952,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 28,
+  "mode": "bowl_physics",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524341821670532,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "DiningTable"
+  ],
+  "egg_y": 0.878,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 28,
+  "mode": "drop_over_table",
+  "start": [
+   "CounterTop"
+  ],
+  "closed_container": false,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "DiningTable",
+  "table_items": 3,
+  "bowl_on_table": true,
+  "bowl_material": [
+   "Plastic"
+  ],
+  "hand_y": 0.9524341821670532,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.03,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": false
+ },
+ {
+  "scene": 29,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "forced",
+  "pick_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 7,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9832340478897095,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 1.099,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 29,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "forced",
+  "pick_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 7,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9832340478897095,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 1.093,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 29,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "forced",
+  "pick_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 7,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.983234167098999,
+  "place_ok": false,
+  "place_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_cracked": false,
+  "egg_on": [],
+  "egg_y": 0.983,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 29,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "forced",
+  "pick_error": "NullReferenceException: Target object not found within the specified visibility.. trace:  ",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 7,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Ceramic"
+  ],
+  "hand_y": 0.9832340478897095,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Floor"
+  ],
+  "egg_y": 0.064,
+  "fell_through_world": false,
+  "egg_on_floor": true,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 30,
+  "mode": "table_stationary",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.979224443435669,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.951,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 30,
+  "mode": "table_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.979224443435669,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "CounterTop"
+  ],
+  "egg_y": 0.945,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 30,
+  "mode": "bowl_physics",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.979224443435669,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": false,
+  "egg_on": [
+   "Bowl",
+   "CounterTop"
+  ],
+  "egg_y": 0.963,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [],
+  "fridge_left_open": true
+ },
+ {
+  "scene": 30,
+  "mode": "drop_over_table",
+  "start": [
+   "Fridge"
+  ],
+  "closed_container": true,
+  "pickup": "normal",
+  "pick_error": "",
+  "egg_broken_on_pick": false,
+  "table": "CounterTop",
+  "table_items": 6,
+  "bowl_on_table": false,
+  "bowl_material": [
+   "Glass"
+  ],
+  "hand_y": 0.979224443435669,
+  "place_ok": true,
+  "place_error": "",
+  "egg_cracked": true,
+  "egg_on": [],
+  "egg_y": 0.088,
+  "fell_through_world": false,
+  "egg_on_floor": false,
+  "knocked": [],
+  "newly_broken": [
+   "Egg"
+  ],
+  "fridge_left_open": true
+ }
+]

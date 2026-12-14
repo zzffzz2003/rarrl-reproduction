@@ -1,0 +1,5 @@
+﻿ppo_sees,success_%,sd,min,max,calls,calls_on_normal,tokens,return,seeds
+full (42),79.5,0.8,78.6,80.8,1.42,0.33,1179,0.182,5
+no history,79.8,1.5,78.2,82.0,1.44,0.34,1198,0.19,5
+no budget,79.2,1.6,77.8,81.9,1.36,0.32,1132,0.18,5
+step type only,72.3,0.0,72.3,72.3,2.13,1.1,1387,-0.025,5

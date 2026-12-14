@@ -1,0 +1,9 @@
+﻿policy,3D_%,sim_%,3D_tokens,sim_tokens
+never,27.8,29.1,0,0
+always,47.2,39.0,2316,2231
+always_unbudgeted,55.6,61.9,16836,15870
+heuristic,44.4,42.5,2293,2135
+step_type,47.2,55.4,2107,1976
+feature,66.7,72.9,1547,1311
+ppo,72.2,80.5,1166,1259
+Pearson r,0.958,,,

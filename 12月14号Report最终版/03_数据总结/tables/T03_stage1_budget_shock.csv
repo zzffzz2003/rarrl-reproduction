@@ -1,0 +1,13 @@
+﻿task,policy,no_shock_%,shock_%
+task_decomposition,never,43.6,43.6
+task_decomposition,always,55.5,54.6
+task_decomposition,fixed,53.2,50.8
+task_decomposition,threshold,60.9,57.1
+task_decomposition,dp_return,73.9,66.0
+task_decomposition,ppo,70.8,64.5
+structured_navigation,never,53.2,53.2
+structured_navigation,always,71.3,69.6
+structured_navigation,fixed,64.2,63.1
+structured_navigation,threshold,78.0,74.3
+structured_navigation,dp_return,86.2,82.1
+structured_navigation,ppo,85.5,81.2

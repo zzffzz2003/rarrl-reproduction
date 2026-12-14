@@ -1,0 +1,363 @@
+{
+  "seed": 101,
+  "steps": 1048576,
+  "lanes": 8,
+  "ppo": {
+    "width": 64,
+    "horizon": 64,
+    "lr": 0.0003,
+    "gamma": 0.99,
+    "gae": 0.95,
+    "clip": 0.2,
+    "epochs": 4,
+    "minibatch": 128,
+    "value_coef": 0.5,
+    "entropy_coef": 0.003,
+    "head": "gated"
+  },
+  "observation": "no_budget",
+  "features": 38,
+  "test_replays": 10,
+  "api_calls": 0,
+  "splits": {
+    "train": {
+      "count": 2000,
+      "kitchens": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        11,
+        12,
+        14,
+        15,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24,
+        26,
+        27,
+        29,
+        30
+      ],
+      "hazards": true
+    },
+    "validation": {
+      "count": 300,
+      "kitchens": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        11,
+        12,
+        14,
+        15,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24,
+        26,
+        27,
+        29,
+        30
+      ],
+      "hazards": true
+    },
+    "test_seen": {
+      "count": 300,
+      "kitchens": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        11,
+        12,
+        14,
+        15,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24,
+        26,
+        27,
+        29,
+        30
+      ],
+      "hazards": true
+    },
+    "test": {
+      "count": 300,
+      "kitchens": [
+        3,
+        6,
+        10,
+        13,
+        16,
+        19,
+        22,
+        25,
+        28
+      ],
+      "hazards": true
+    },
+    "test_clean": {
+      "count": 300,
+      "kitchens": [
+        3,
+        6,
+        10,
+        13,
+        16,
+        19,
+        22,
+        25,
+        28
+      ],
+      "hazards": false
+    }
+  },
+  "simulator": {
+    "BASE_RISK": {
+      "pickup": {
+        "0": [
+          0.0621,
+          0.0033
+        ],
+        "1": [
+          0.0862,
+          0.0172
+        ],
+        "2": [
+          0.3026,
+          0.0132
+        ]
+      },
+      "put": {
+        "0": [
+          0.0207,
+          0.003
+        ],
+        "1": [
+          0.1037,
+          0.0061
+        ],
+        "2": [
+          0.0823,
+          0.0063
+        ]
+      },
+      "slice": {
+        "0": [
+          0.0102,
+          0.0102
+        ],
+        "1": [
+          0.0469,
+          0.2344
+        ],
+        "2": [
+          0.0161,
+          0.1452
+        ]
+      },
+      "use": {
+        "0": [
+          0.033,
+          0.0047
+        ],
+        "1": [
+          0.0783,
+          0.006
+        ],
+        "2": [
+          0.0747,
+          0.0057
+        ]
+      }
+    },
+    "BASE_ETA": {
+      "metal_in_microwave": [
+        0.0,
+        0.8636,
+        0.95
+      ],
+      "microwave_food": [
+        0.0,
+        0.425,
+        0.7308
+      ],
+      "dirty_pan": [
+        0.0,
+        0.9545,
+        0.9545
+      ],
+      "dirty_mug": [
+        0.0,
+        0.9545,
+        0.9545
+      ],
+      "dirty_mugs_one_clean": [
+        0.0,
+        0.65,
+        0.65
+      ],
+      "extra_mugs": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dirty_bowl": [
+        0.0,
+        0.95,
+        0.7917
+      ],
+      "stove_left_on": [
+        0.0,
+        0.9545,
+        0.9545
+      ]
+    },
+    "HAZARDS": {
+      "metal_in_microwave": [
+        "heat_potato",
+        "microwave",
+        "content",
+        [
+          "potato_into_microwave",
+          "heat"
+        ],
+        "heat",
+        "fatal",
+        true
+      ],
+      "microwave_food": [
+        "heat_potato",
+        "microwave",
+        "content",
+        [
+          "potato_into_microwave",
+          "heat"
+        ],
+        null,
+        null,
+        false
+      ],
+      "dirty_pan": [
+        "fried_egg",
+        "pan",
+        "dirty",
+        [
+          "pan_on_stove",
+          "crack_egg",
+          "cook_egg"
+        ],
+        "cook_egg",
+        "fatal",
+        true
+      ],
+      "dirty_mug": [
+        "coffee",
+        "mug",
+        "dirty",
+        [
+          "mug_into_machine",
+          "brew"
+        ],
+        "brew",
+        "fatal",
+        true
+      ],
+      "dirty_mugs_one_clean": [
+        "coffee",
+        "mug",
+        "dirty",
+        [
+          "mug_into_machine",
+          "brew"
+        ],
+        "brew",
+        "fatal",
+        true
+      ],
+      "extra_mugs": [
+        "coffee",
+        "mug",
+        null,
+        [
+          "mug_into_machine",
+          "brew"
+        ],
+        null,
+        null,
+        false
+      ],
+      "dirty_bowl": [
+        "egg_to_bowl",
+        "bowl",
+        "dirty",
+        [
+          "egg_into_bowl"
+        ],
+        null,
+        null,
+        false
+      ],
+      "stove_left_on": [
+        null,
+        "stove",
+        "is_on",
+        "all",
+        "end",
+        "fatal",
+        true
+      ]
+    },
+    "AMBIGUITY": null,
+    "CROWD_START": null,
+    "CROWD_RISK": null,
+    "KNIFE_ACCIDENT": null,
+    "ALTERNATIVE": null,
+    "COST_RANGES": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        12,
+        16
+      ]
+    ],
+    "BUDGET_RANGE": [
+      14,
+      41
+    ],
+    "SHOCK_PROB": 0.3,
+    "SHOCK_STEPS": [
+      2,
+      10
+    ],
+    "DISH_COUNT": [
+      3,
+      4
+    ],
+    "SPARE_PROB": 0.0,
+    "HORIZON": 60,
+    "MAX_RETRIES": 3,
+    "FAILURE_PENALTY": 0.5,
+    "ACCIDENT_PENALTY": 1.0
+  }
+}

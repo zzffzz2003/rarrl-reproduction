@@ -1,0 +1,10 @@
+stage = "c"
+
+[thor]
+headless = true
+model = "gpt-4o-mini-2024-07-18"
+timeout = 20
+requests = 8
+output_tokens = 2048
+max_steps = 50
+threshold = 0.5
